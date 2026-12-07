@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>NEO-B BIZ ACADEMY 실전 운영보드</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="data.js"></script>
+<script src="log.js"></script>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1c2430; --mute:#6b7685; --line:#e4e7ec; --brand:#E8B04B; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Malgun Gothic",-apple-system,sans-serif; background:var(--bg); color:var(--ink); }
+  header { background:#111; color:#fff; padding:20px 28px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+  h1 { font-size:20px; margin:0; letter-spacing:-.2px; }
+  h1 b { color:var(--brand); }
+  .sub { color:#b8bec8; font-size:13px; margin-top:4px; }
+  .dday { background:var(--brand); color:#111; font-weight:700; padding:8px 14px; border-radius:20px; font-size:14px; white-space:nowrap; }
+  main { max-width:1100px; margin:0 auto; padding:24px 16px 60px; }
+  .tabs { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:20px; }
+  .tabs button { border:1px solid var(--line); background:#fff; padding:8px 16px; border-radius:20px; font-size:14px; cursor:pointer; font-family:inherit; color:var(--ink); white-space:nowrap; }
+  .tabs button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .row { display:grid; gap:16px; margin-bottom:16px; }
+  .kpis { grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); }
+  .chs { grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr)); }
+  .row > * { min-width:0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+  .card h3 { margin:0 0 12px; font-size:15px; }
+  .card h3 small { color:var(--mute); font-weight:400; font-size:12px; margin-left:6px; }
+  .kpi .label { color:var(--mute); font-size:13px; }
+  .kpi .num { font-size:28px; font-weight:700; margin:6px 0 2px; }
+  .up { color:#16a34a; font-size:12px; } .na { color:var(--mute); font-size:12px; }
+  .chart { position:relative; height:260px; }
+  .empty { color:var(--mute); font-size:13px; text-align:center; padding:40px 10px; border:1px dashed var(--line); border-radius:10px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  td, th { text-align:left; padding:8px 4px; border-bottom:1px solid var(--line); }
+  th { color:var(--mute); font-weight:600; font-size:13px; }
+  td.r, th.r { text-align:right; }
+  .scroll { overflow-x:auto; }
+  .scroll table { min-width:640px; }
+  .scroll th, .scroll td { white-space:nowrap; } .scroll td.t { white-space:normal; }
+  .pill { display:inline-block; padding:2px 9px; border-radius:10px; font-size:12px; color:#fff; white-space:nowrap; }
+  .pill.wait { background:#e5e7eb; color:#4b5563; }
+  .chhead { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px; }
+  .chhead b { font-size:15px; }
+  .mstats { display:grid; grid-template-columns:repeat(3,1fr); gap:6px 12px; margin:6px 0 12px; }
+  .mstats div { font-size:12px; color:var(--mute); } .mstats b { display:block; font-size:18px; color:var(--ink); }
+  .prog { height:8px; border-radius:4px; background:var(--line); overflow:hidden; }
+  .prog i { display:block; height:100%; }
+  .progtxt { font-size:12px; color:var(--mute); margin-top:6px; }
+  ul.check { list-style:none; margin:0; padding:0; }
+  ul.check li { display:flex; gap:10px; align-items:flex-start; padding:9px 0; border-bottom:1px solid var(--line); font-size:14px; }
+  ul.check li:last-child { border-bottom:0; }
+  ul.check .box { flex:none; width:20px; height:20px; border-radius:6px; border:2px solid var(--line); display:flex; align-items:center; justify-content:center; font-size:13px; color:#fff; }
+  ul.check li.done .box { border-color:transparent; }
+  ul.check li.done span.t { color:var(--mute); }
+  ul.check .when { margin-left:auto; color:var(--mute); font-size:12px; white-space:nowrap; }
+  a { color:#2f5bea; }
+  .note { color:var(--mute); font-size:13px; line-height:1.6; margin:0 0 16px; }
+  footer { color:var(--mute); font-size:12px; text-align:center; padding:20px; }
+  @media (max-width:520px) { header { padding:16px; } h1 { font-size:18px; } .kpi .num { font-size:24px; } }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1><b>NEO-B BIZ ACADEMY</b> 실전 운영보드</h1>
+    <div class="sub"><span id="office"></span> · 개업 사무소 SNS를 0부터 운영한 기록 | 마지막 업데이트: <span id="updated"></span></div>
+  </div>
+  <div class="dday" id="dday"></div>
+</header>
+<main>
+  <div class="tabs" id="tabs"></div>
+  <div id="view"></div>
+</main>
+<footer>모든 셋팅·운영 과정은 컴퓨터·휴대폰 화면 녹화로 남기고 있습니다.</footer>
+
+<script>
+const CFG = {
+  all:  {name:"종합"},
+  blog: {name:"네이버 블로그", color:"#03a94d", fol:"이웃",   post:"글",   view:"누적 조회"},
+  ig:   {name:"인스타그램",    color:"#d6249f", fol:"팔로워", post:"게시물", view:"누적 조회"},
+  th:   {name:"스레드",        color:"#7c3aed", fol:"팔로워", post:"글",   view:"누적 조회"},
+  tt:   {name:"틱톡",          color:"#111827", fol:"팔로워", post:"영상", view:"누적 조회"},
+  yt:   {name:"유튜브",        color:"#e03131", fol:"구독자", post:"영상", view:"누적 조회"},
+  clip: {name:"네이버 클립",   color:"#0891b2", fol:"팔로워", post:"클립", view:"누적 조회"},
+  log:  {name:"운영 기록"}
+};
+const CH = ["blog","ig","th","tt","yt","clip"];
+// 주소 끝에 #yt / #ig / #log 등을 붙이면 그 탭으로 바로 열림 (보고 캡처용)
+let tab = CFG[location.hash.slice(1)] ? location.hash.slice(1) : "all", charts = [];
+
+const fmt = n => n==null ? "-" : Math.round(n).toLocaleString("ko-KR");
+const esc = s => String(s??"").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const md = s => { const d=new Date(s); return `${d.getMonth()+1}/${d.getDate()}`; };
+const today = () => { const d=new Date(); d.setHours(0,0,0,0); return d; };
+const dPlus = s => Math.floor((today()-new Date(s+"T00:00:00"))/864e5);
+const last = k => { const a=BOARD.daily[k]; return a.length ? a[a.length-1] : null; };
+// 7일 전(없으면 가장 오래된) 기록과 비교한 증가분
+function gain7(k, f){
+  const a = BOARD.daily[k]; if(a.length<2) return null;
+  const cut = new Date(a[a.length-1].d); cut.setDate(cut.getDate()-7);
+  const base = [...a].reverse().find(r => new Date(r.d)<=cut) || a[0];
+  return (a[a.length-1][f]??0) - (base[f]??0);
+}
+const setupDone = k => BOARD.setup[k].filter(s=>s[1]).length;
+
+function header(){
+  document.getElementById("office").textContent = BOARD.office;
+  document.getElementById("updated").textContent = BOARD.updated;
+  const opened = CH.map(k=>BOARD.channels[k].opened).filter(Boolean).sort();
+  document.getElementById("dday").textContent = opened.length ? `운영 D+${dPlus(opened[0])}일 · 채널 ${opened.length}/${CH.length}개 개설` : "채널 개설 준비 중";
+}
+function renderTabs(){
+  document.getElementById("tabs").innerHTML = Object.keys(CFG).map(k=>`<button class="${tab===k?"on":""}" onclick="go('${k}')">${CFG[k].name}</button>`).join("");
+}
+function go(k){ tab=k; history.replaceState(null,"","#"+k); draw(); }
+function statusPill(k){
+  const c = BOARD.channels[k];
+  return c.opened ? `<span class="pill" style="background:${CFG[k].color}">D+${dPlus(c.opened)}</span>` : `<span class="pill wait">개설 준비 중</span>`;
+}
+function kpi(label, num, sub){ return `<div class="card kpi"><div class="label">${label}</div><div class="num">${num}</div>${sub}</div>`; }
+const gainTxt = g => g==null ? `<div class="na">비교할 기록 없음</div>` : `<div class="up">최근 7일 ${g>=0?"+":""}${fmt(g)}</div>`;
+
+function lineChart(id, sets, labels){
+  const el = document.getElementById(id); if(!el || typeof Chart==="undefined") return;
+  charts.push(new Chart(el, {type:"line", data:{labels, datasets:sets},
+    options:{responsive:true, maintainAspectRatio:false, interaction:{mode:"index", intersect:false},
+      plugins:{legend:{display:sets.length>1, position:"bottom"}},
+      scales:{y:{beginAtZero:true, ticks:{precision:0}}}}}));
+}
+// 여러 채널의 날짜를 합쳐 한 축으로 (기록 없는 날은 직전 값 유지)
+function mergedSeries(keys, f){
+  const days = [...new Set(keys.flatMap(k=>BOARD.daily[k].map(r=>r.d)))].sort();
+  const series = keys.map(k=>{ let v=null; const m=new Map(BOARD.daily[k].map(r=>[r.d,r[f]])); return days.map(d=>{ if(m.has(d)) v=m.get(d); return v; }); });
+  return {days, series};
+}
+
+function drawAll(){
+  const v = document.getElementById("view");
+  const totF = CH.reduce((s,k)=>s+((last(k)||{}).f||0),0);
+  const totP = CH.reduce((s,k)=>s+((last(k)||{}).p||0),0);
+  const totV = CH.reduce((s,k)=>s+((last(k)||{}).v||0),0);
+  const sDone = CH.reduce((s,k)=>s+setupDone(k),0), sAll = CH.reduce((s,k)=>s+BOARD.setup[k].length,0);
+  const opened = CH.filter(k=>BOARD.channels[k].opened);
+  const withData = opened.filter(k=>BOARD.daily[k].length);
+  v.innerHTML = `
+    <p class="note">개업한 중개사무소가 SNS 6개 채널을 처음부터 열고 운영하면서 쌓은 숫자입니다. 채널마다 개설한 날을 D+0으로 놓고 셉니다.</p>
+    <div class="row kpis">
+      ${kpi("개설한 채널", `${opened.length}<small style="font-size:15px;color:var(--mute)"> / ${CH.length}</small>`, `<div class="na">셋팅 ${sDone}/${sAll} 완료</div>`)}
+      ${kpi("전체 팔로워·구독자·이웃", fmt(totF), `<div class="na">6개 채널 합계</div>`)}
+      ${kpi("올린 콘텐츠", fmt(totP), `<div class="na">글·게시물·영상 합계</div>`)}
+      ${kpi("누적 조회", fmt(totV), `<div class="na">6개 채널 합계</div>`)}
+    </div>
+    <div class="card" style="margin-bottom:16px"><h3>팔로워·구독자 추이 <small>채널별 선 + 합계 점선</small></h3>
+      ${withData.length ? `<div class="chart"><canvas id="cAll"></canvas></div>` : `<div class="empty">채널을 개설하면 첫날(0명)부터 선이 그려집니다.</div>`}
+    </div>
+    <div class="row chs">${CH.map(k=>{
+      const r = last(k)||{}, n=BOARD.setup[k].length, d=setupDone(k);
+      return `<div class="card" style="cursor:pointer" onclick="go('${k}')">
+        <div class="chhead"><b>${CFG[k].name}</b>${statusPill(k)}</div>
+        <div class="mstats"><div>${CFG[k].fol}<b>${fmt(r.f)}</b></div><div>${CFG[k].post}<b>${fmt(r.p)}</b></div><div>${CFG[k].view}<b>${fmt(r.v)}</b></div></div>
+        <div class="prog"><i style="width:${d/n*100}%;background:${CFG[k].color}"></i></div>
+        <div class="progtxt">셋팅 ${d}/${n} 완료</div>
+      </div>`;}).join("")}</div>`;
+  if(withData.length){
+    const {days, series} = mergedSeries(withData, "f");
+    const sets = withData.map((k,i)=>({label:CFG[k].name, data:series[i], borderColor:CFG[k].color, backgroundColor:CFG[k].color, tension:.25, spanGaps:true}));
+    if(withData.length>1) sets.push({label:"합계", data:days.map((_,j)=>series.reduce((s,a)=>s+(a[j]||0),0)), borderColor:"#9aa3af", borderDash:[6,4], pointRadius:0});
+    lineChart("cAll", sets, days.map(md));
+  }
+}
+
+function drawChannel(k){
+  const v = document.getElementById("view"), c = BOARD.channels[k], C = CFG[k], r = last(k)||{};
+  const link = c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.handle||c.url)}</a>` : esc(c.handle||"주소 등록 전");
+  const posts = [...BOARD.posts[k]].sort((a,b)=>a.date<b.date?1:-1);
+  v.innerHTML = `
+    <p class="note">${C.name} · ${link}${c.title?` · ${esc(c.title)}`:""} · ${c.opened?`${c.opened} 개설 (D+${dPlus(c.opened)})`:"아직 개설 전"}</p>
+    <div class="row kpis">
+      ${kpi(C.fol, fmt(r.f), gainTxt(gain7(k,"f")))}
+      ${kpi(`올린 ${C.post}`, fmt(r.p), gainTxt(gain7(k,"p")))}
+      ${kpi(C.view, fmt(r.v), gainTxt(gain7(k,"v")))}
+      ${kpi("셋팅 진행", `${setupDone(k)}/${BOARD.setup[k].length}`, `<div class="na">아래 체크리스트</div>`)}
+    </div>
+    <div class="row chs">
+      <div class="card"><h3>${C.fol} 추이 <small>개설일부터</small></h3>
+        ${BOARD.daily[k].length ? `<div class="chart"><canvas id="cF"></canvas></div>` : `<div class="empty">개설한 날부터 기록합니다.</div>`}</div>
+      <div class="card"><h3>${C.view} 추이 <small>개설일부터</small></h3>
+        ${BOARD.daily[k].length ? `<div class="chart"><canvas id="cV"></canvas></div>` : `<div class="empty">첫 ${C.post}을 올리면 그려집니다.</div>`}</div>
+    </div>
+    <div class="card" style="margin-bottom:16px"><h3>셋팅 체크리스트 <small>수강생 매뉴얼과 같은 순서</small></h3>
+      <ul class="check">${BOARD.setup[k].map(([t,d])=>`<li class="${d?"done":""}"><span class="box" style="${d?`background:${C.color}`:""}">${d?"✓":""}</span><span class="t">${esc(t)}</span><span class="when">${d?md(d):""}</span></li>`).join("")}</ul>
+    </div>
+    <div class="card"><h3>올린 ${C.post} <small>${posts.length}개</small></h3>
+      ${posts.length ? `<div class="scroll"><table><tr><th>날짜</th><th>제목</th><th>종류</th><th class="r">조회</th><th class="r">좋아요</th><th class="r">댓글</th></tr>
+        ${posts.map(p=>`<tr><td>${md(p.date)}</td><td class="t">${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>`:esc(p.title)}</td><td>${esc(p.type||"")}</td><td class="r">${fmt(p.views)}</td><td class="r">${fmt(p.likes)}</td><td class="r">${fmt(p.comments)}</td></tr>`).join("")}
+      </table></div>` : `<div class="empty">아직 올린 ${C.post}이 없습니다.</div>`}
+    </div>`;
+  const a = BOARD.daily[k];
+  if(a.length){
+    lineChart("cF", [{label:C.fol, data:a.map(x=>x.f), borderColor:C.color, backgroundColor:C.color, tension:.25, spanGaps:true}], a.map(x=>md(x.d)));
+    lineChart("cV", [{label:C.view, data:a.map(x=>x.v), borderColor:C.color, backgroundColor:C.color, tension:.25, spanGaps:true}], a.map(x=>md(x.d)));
+  }
+}
+
+function drawLog(){
+  const list = [...BOARD.log].sort((a,b)=>a.date<b.date?1:-1);
+  document.getElementById("view").innerHTML = `
+    <p class="note">채널을 열고 셋팅하고 콘텐츠를 올린 날마다 남긴 기록입니다. 작업 화면은 모두 녹화해 두었고, 정리된 과정은 수강생 매뉴얼(영상·홈페이지 글)로 이어집니다.</p>
+    <div class="card"><h3>운영 기록 <small>${list.length}건</small></h3>
+      ${list.length ? `<div class="scroll"><table><tr><th>날짜</th><th>채널</th><th>한 일</th><th>녹화</th><th>매뉴얼</th></tr>
+        ${list.map(x=>`<tr><td>${md(x.date)}</td><td>${CFG[x.ch]?`<span class="pill" style="background:${CFG[x.ch].color||"#6b7685"}">${CFG[x.ch].name}</span>`:x.ch==="all"?`<span class="pill" style="background:#6b7685">전체</span>`:esc(x.ch)}</td><td class="t">${esc(x.what)}</td><td>${esc(x.rec||"-")}</td><td class="t">${x.link?`<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.manual||"보기")}</a>`:esc(x.manual||"정리 중")}</td></tr>`).join("")}
+      </table></div>` : `<div class="empty">첫 채널을 개설하면 기록이 시작됩니다.</div>`}
+    </div>`;
+}
+
+function draw(){
+  charts.forEach(c=>c.destroy()); charts=[];
+  renderTabs();
+  if(tab==="all") drawAll(); else if(tab==="log") drawLog(); else drawChannel(tab);
+}
+window.addEventListener("hashchange", ()=>{ const k=location.hash.slice(1); if(CFG[k] && k!==tab){ tab=k; draw(); } });
+header(); draw();
+</script>
+</body>
+</html>
