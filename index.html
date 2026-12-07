@@ -14,7 +14,8 @@
   body { margin:0; font-family:"Malgun Gothic",-apple-system,sans-serif; background:var(--bg); color:var(--ink); }
   header { background:#111; color:#fff; padding:20px 28px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
   h1 { font-size:20px; margin:0; letter-spacing:-.2px; }
-  h1 b { color:var(--brand); }
+  h1 { display:flex; align-items:center; gap:12px; }
+  h1 .logo { height:30px; width:auto; display:block; }
   .sub { color:#b8bec8; font-size:13px; margin-top:4px; }
   .dday { background:var(--brand); color:#111; font-weight:700; padding:8px 14px; border-radius:20px; font-size:14px; white-space:nowrap; }
   main { max-width:1100px; margin:0 auto; padding:24px 16px 60px; }
@@ -59,13 +60,13 @@
   a { color:#2f5bea; }
   .note { color:var(--mute); font-size:13px; line-height:1.6; margin:0 0 16px; }
   footer { color:var(--mute); font-size:12px; text-align:center; padding:20px; }
-  @media (max-width:520px) { header { padding:16px; } h1 { font-size:18px; } .kpi .num { font-size:24px; } }
+  @media (max-width:520px) { header { padding:16px; } h1 { font-size:18px; gap:10px; } h1 .logo { height:22px; } .kpi .num { font-size:24px; } }
 </style>
 </head>
 <body>
 <header>
   <div>
-    <h1><b>NEO-B BIZ ACADEMY</b> 실전 운영보드</h1>
+    <h1><img class="logo" src="logo.svg" alt="NEO-B BIZ ACADEMY"> 실전 운영보드</h1>
     <div class="sub"><span id="office"></span> · 개업 사무소 SNS를 0부터 운영한 기록 | 마지막 업데이트: <span id="updated"></span></div>
   </div>
   <div class="dday" id="dday"></div>
