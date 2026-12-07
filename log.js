@@ -39,5 +39,13 @@ BOARD.log = [
   "rec": "12:29 녹화",
   "manual": "",
   "link": "https://neobsup-eng.github.io/neob-ops-board/"
+ },
+ {
+  "date": "2026-12-07",
+  "ch": "전체",
+  "what": "새 계정 4채널 운영보드 연결: 블로그(budongsanis)·인스타·스레드·네이버 클립(@neob_zip), D+0 숫자 기록, 매일 17시 공개 숫자 자동 수집 시작",
+  "rec": "18:35 녹화",
+  "manual": "",
+  "link": ""
  }
 ];
