@@ -6,8 +6,8 @@
 <meta name="robots" content="noindex, nofollow">
 <title>NEO-B BIZ ACADEMY 실전 운영보드</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-<script src="data.js"></script>
-<script src="log.js"></script>
+<!-- 숫자 파일은 열 때마다 새로 받기 (GitHub Pages가 10분간 옛 파일을 보여 주는 것 방지) -->
+<script>const T = Date.now(); document.write(`<script src="data.js?t=${T}"><\/script><script src="log.js?t=${T}"><\/script>`);</script>
 <style>
   :root { --bg:#f6f7f9; --card:#fff; --ink:#1c2430; --mute:#6b7685; --line:#e4e7ec; --brand:#E8B04B; }
   * { box-sizing:border-box; }
