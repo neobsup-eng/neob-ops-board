@@ -1,7 +1,7 @@
 // NEO-B BIZ ACADEMY 실전 운영보드 데이터 — 숫자 갱신은 이 파일만 고친다 (index.html은 그대로)
 // 날짜는 모두 "YYYY-MM-DD". 숫자를 못 읽은 칸은 null (화면에 "-"로 표시, 지어서 채우지 않는다)
 const BOARD = {
-  updated: "2026-12-07 00:00",
+  updated: "2026-12-07 12:29",
   office: "부동산이즈 부동산중개법인",
 
   // 채널 기본 정보. opened = 개설일(이 날이 D+0), 개설 전이면 null

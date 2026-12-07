@@ -31,5 +31,13 @@ BOARD.log = [
   "rec": "12:21 녹화",
   "manual": "00_목차",
   "link": ""
+ },
+ {
+  "date": "2026-12-07",
+  "ch": "all",
+  "what": "실전 운영보드 공개 링크 오픈 (누구나 링크로 열람)",
+  "rec": "12:29 녹화",
+  "manual": "",
+  "link": "https://neobsup-eng.github.io/neob-ops-board/"
  }
 ];
