@@ -143,5 +143,53 @@ BOARD.log = [
   "rec": "15:44 녹화",
   "manual": "",
   "link": ""
+ },
+ {
+  "date": "2026-12-10",
+  "ch": "all",
+  "what": "채널별 알고리즘 기준 반영: neob_zip 스레드 자동 글 끝맺음을 구체적 질문으로, 수강생 배포 05 올리기 v0.4·10 스레드 v0.2 수정 후 배포 문서·설치팩 다시 만듦",
+  "rec": "10:31 녹화",
+  "manual": "05 올리기 v0.4, 10 스레드 v0.2",
+  "link": ""
+ },
+ {
+  "date": "2026-12-10",
+  "ch": "yt",
+  "what": "릴스 「집 수리비 집주인 vs 세입자」 유튜브 쇼츠 공개 게시(vidIQ)",
+  "rec": "15:49 녹화",
+  "manual": "",
+  "link": "https://www.youtube.com/shorts/UEHF_-fG0hI"
+ },
+ {
+  "date": "2026-12-10",
+  "ch": "th",
+  "what": "릴스 「집 수리비 집주인 vs 세입자」 스레드 게시(vidIQ, 영상+질문형 글, 주제 태그 부동산)",
+  "rec": "15:49 녹화",
+  "manual": "",
+  "link": "https://www.threads.com/@neob_zip/post/DgwjCebNNsK"
+ },
+ {
+  "date": "2026-12-10",
+  "ch": "clip",
+  "what": "릴스 「집 수리비 집주인 vs 세입자」 네이버 클립 게시(커버·설명·카테고리 부동산, 검색어 태그 5개)",
+  "rec": "15:49 녹화",
+  "manual": "",
+  "link": "https://clip.naver.com/@neob_zip"
+ },
+ {
+  "date": "2026-12-10",
+  "ch": "tt",
+  "what": "릴스 「집 수리비 집주인 vs 세입자」 TikTok Studio PC 초안 저장(캡션·커버), 대표님이 사운드 넣고 게시 예정",
+  "rec": "15:49 녹화",
+  "manual": "",
+  "link": ""
+ },
+ {
+  "date": "2026-12-10",
+  "ch": "ig",
+  "what": "릴스 「집 수리비 집주인 vs 세입자」 영상·썸네일·캡션을 @neob_zip 내 계정 DM에 저장, 대표님이 앱에서 음악 넣고 게시 예정",
+  "rec": "15:49 녹화",
+  "manual": "",
+  "link": ""
  }
 ];
