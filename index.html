@@ -7,7 +7,7 @@
 <title>NEO-B BIZ ACADEMY 실전 운영보드</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <!-- 숫자 파일은 열 때마다 새로 받기 (GitHub Pages가 10분간 옛 파일을 보여 주는 것 방지) -->
-<script>const T = Date.now(); document.write(`<script src="data.js?t=${T}"><\/script><script src="log.js?t=${T}"><\/script>`);</script>
+<script>const T = Date.now(); document.write(`<script src="data.js?t=${T}"><\/script><script src="log.js?t=${T}"><\/script><script src="posts.js?t=${T}"><\/script>`);</script>
 <style>
   :root { --bg:#f6f7f9; --card:#fff; --ink:#1c2430; --mute:#6b7685; --line:#e4e7ec; --brand:#E8B04B; }
   * { box-sizing:border-box; }
@@ -47,16 +47,15 @@
   .chhead b { font-size:15px; }
   .mstats { display:grid; grid-template-columns:repeat(3,1fr); gap:6px 12px; margin:6px 0 12px; }
   .mstats div { font-size:12px; color:var(--mute); } .mstats b { display:block; font-size:18px; color:var(--ink); }
-  .prog { height:8px; border-radius:4px; background:var(--line); overflow:hidden; }
-  .prog i { display:block; height:100%; }
-  .progtxt { font-size:12px; color:var(--mute); margin-top:6px; }
-  ul.check { list-style:none; margin:0; padding:0; }
-  ul.check li { display:flex; gap:10px; align-items:flex-start; padding:9px 0; border-bottom:1px solid var(--line); font-size:14px; }
-  ul.check li:last-child { border-bottom:0; }
-  ul.check .box { flex:none; width:20px; height:20px; border-radius:6px; border:2px solid var(--line); display:flex; align-items:center; justify-content:center; font-size:13px; color:#fff; }
-  ul.check li.done .box { border-color:transparent; }
-  ul.check li.done span.t { color:var(--mute); }
-  ul.check .when { margin-left:auto; color:var(--mute); font-size:12px; white-space:nowrap; }
+  details.wk { border:1px solid var(--line); border-radius:10px; margin-bottom:8px; }
+  details.wk > summary { cursor:pointer; padding:10px 14px; display:flex; justify-content:space-between; gap:10px; font-weight:600; font-size:14px; list-style:none; }
+  details.wk > summary::-webkit-details-marker { display:none; }
+  details.wk > summary::before { content:"▸"; color:var(--mute); margin-right:6px; }
+  details.wk[open] > summary::before { content:"▾"; }
+  details.wk > summary span { flex:1; } details.wk > summary small { color:var(--mute); font-weight:400; margin-left:6px; }
+  details.wk > .scroll { padding:0 14px 8px; }
+  .pill.ok { background:#16a34a; } .pill.sch { background:#f59e0b; }
+  .grp { margin-bottom:16px; }
   a { color:#2f5bea; }
   .note { color:var(--mute); font-size:13px; line-height:1.6; margin:0 0 16px; }
   footer { color:var(--mute); font-size:12px; text-align:center; padding:20px; }
@@ -108,7 +107,16 @@ function gain7(k, f){
   const base = [...a].reverse().find(r => new Date(r.d)<=cut) || a[0];
   return (a[a.length-1][f]??0) - (base[f]??0);
 }
-const setupDone = k => BOARD.setup[k].filter(s=>s[1]).length;
+// 누적 조회: 매일 수집 값이 없으면(인스타·스레드·클립은 채널 누적 조회가 공개 안 됨) 게시물별 조회 합계로
+const man = n => n>=10000 ? `${(n/10000).toFixed(1).replace(/\.0$/,"")}만` : fmt(n);
+function viewOf(k){
+  const r = last(k)||{};
+  if(r.v!=null) return {v:r.v, txt:fmt(r.v)};
+  const ps = (BOARD.posts[k]||[]).filter(p=>p.views!=null);
+  if(!ps.length) return {v:null, txt:"-"};
+  const v = ps.reduce((s,p)=>s+p.views,0), ap = ps.some(p=>(p.approx||[]).includes("views"));
+  return {v, txt:ap?`약 ${man(v)}`:fmt(v), posts:true};
+}
 
 function header(){
   document.getElementById("office").textContent = BOARD.office;
@@ -145,14 +153,13 @@ function drawAll(){
   const v = document.getElementById("view");
   const totF = CH.reduce((s,k)=>s+((last(k)||{}).f||0),0);
   const totP = CH.reduce((s,k)=>s+((last(k)||{}).p||0),0);
-  const totV = CH.reduce((s,k)=>s+((last(k)||{}).v||0),0);
-  const sDone = CH.reduce((s,k)=>s+setupDone(k),0), sAll = CH.reduce((s,k)=>s+BOARD.setup[k].length,0);
+  const totV = CH.reduce((s,k)=>s+(viewOf(k).v||0),0);
   const opened = CH.filter(k=>BOARD.channels[k].opened);
   const withData = opened.filter(k=>BOARD.daily[k].length);
   v.innerHTML = `
     <p class="note">개업한 중개사무소가 SNS 6개 채널을 처음부터 열고 운영하면서 쌓은 숫자입니다. 채널마다 개설한 날을 D+0으로 놓고 셉니다.</p>
     <div class="row kpis">
-      ${kpi("개설한 채널", `${opened.length}<small style="font-size:15px;color:var(--mute)"> / ${CH.length}</small>`, `<div class="na">셋팅 ${sDone}/${sAll} 완료</div>`)}
+      ${kpi("개설한 채널", `${opened.length}<small style="font-size:15px;color:var(--mute)"> / ${CH.length}</small>`, `<div class="na">운영 중인 채널</div>`)}
       ${kpi("전체 팔로워·구독자·이웃", fmt(totF), `<div class="na">6개 채널 합계</div>`)}
       ${kpi("올린 콘텐츠", fmt(totP), `<div class="na">글·게시물·영상 합계</div>`)}
       ${kpi("누적 조회", fmt(totV), `<div class="na">6개 채널 합계</div>`)}
@@ -161,12 +168,11 @@ function drawAll(){
       ${withData.length ? `<div class="chart"><canvas id="cAll"></canvas></div>` : `<div class="empty">채널을 개설하면 첫날(0명)부터 선이 그려집니다.</div>`}
     </div>
     <div class="row chs">${CH.concat(EXTRA).map(k=>{
-      const r = last(k)||{}, n=BOARD.setup[k].length, d=setupDone(k);
+      const r = last(k)||{}, vw = viewOf(k);
       return `<div class="card" style="cursor:pointer" onclick="go('${k}')">
         <div class="chhead"><b>${CFG[k].name}</b>${statusPill(k)}</div>
-        <div class="mstats"><div>${CFG[k].fol}<b>${fmt(r.f)}</b></div><div>${CFG[k].post}<b>${fmt(r.p)}</b></div><div>${CFG[k].view}<b>${fmt(r.v)}</b></div></div>
-        <div class="prog"><i style="width:${d/n*100}%;background:${CFG[k].color}"></i></div>
-        <div class="progtxt">셋팅 ${d}/${n} 완료${EXTRA.includes(k)?" · 별도 계정(합계 제외)":""}</div>
+        <div class="mstats"><div>${CFG[k].fol}<b>${fmt(r.f)}</b></div><div>${CFG[k].post}<b>${fmt(r.p)}</b></div><div>${CFG[k].view}<b>${vw.txt}</b></div></div>
+        ${EXTRA.includes(k)?`<div class="na">별도 계정(합계 제외)</div>`:""}
       </div>`;}).join("")}</div>`;
   if(withData.length){
     const {days, series} = mergedSeries(withData, "f");
@@ -176,36 +182,84 @@ function drawAll(){
   }
 }
 
+// 게시물 표 칸 (채널마다 다름). [제목, 키, 단위] — 2026-12-12 대표님 지시
+const COLS = {
+  blog: [["공감","likes"],["댓글","comments"],["공유","shares"]],
+  ig:   [["조회수","views"],["도달","reach"],["평균 시청 시간","avg"]],
+  ig2:  [["조회수","views"],["도달","reach"],["평균 시청 시간","avg"]],
+  th:   [["조회","views"],["좋아요","likes"],["답글","replies"],["리포스트","reposts"],["공유","shares"]],
+  tt:   [["조회","views"],["좋아요","likes"],["댓글","comments"]],
+  yt:   [["상태","status"],["조회수","views"],["노출 클릭률","ctr","%"],["본 비율","viewed","%"],["평균 시청","avg"]],
+  clip: [["조회수","views"],["좋아요","likes"],["댓글","comments"]]
+};
+const dm = s => `${+s.slice(5,7)}/${+s.slice(8,10)}`;   // "2026-12-11 13:59" → 12/11 (아이폰 사파리도 되게 글자로 자름)
+// 주차: 월~일, 그 주 목요일이 속한 달 기준 (12/7~13 = 12월 2주차)
+function weekOf(s){
+  const d = new Date(+s.slice(0,4), +s.slice(5,7)-1, +s.slice(8,10));
+  const mon = new Date(d); mon.setDate(d.getDate()-((d.getDay()+6)%7));
+  const sun = new Date(mon); sun.setDate(mon.getDate()+6);
+  const thu = new Date(mon); thu.setDate(mon.getDate()+3);
+  return {key: mon.getTime(), label: `${thu.getMonth()+1}월 ${Math.ceil(thu.getDate()/7)}주차`,
+          range: `${mon.getMonth()+1}/${mon.getDate()}~${sun.getMonth()+1}/${sun.getDate()}`};
+}
+function cell(p, c){
+  const [, key, unit] = c, v = p[key];
+  if(key==="status") return v==="예약됨" ? `<span class="pill sch">예약됨</span>` : `<span class="pill ok">${esc(v)}</span>`;
+  if(v==null) return p.status!=="예약됨" && p.note && key!=="views" && !(key==="viewed" && p.type==="롱폼") ? `<span class="na">집계 전</span>` : "-";
+  if(typeof v==="string") return esc(v);
+  if((p.approx||[]).includes(key)) return `약 ${man(v)}`;
+  return unit==="%" ? `${v.toFixed(1)}%` : fmt(v);
+}
+function weekBoxes(k, list, unit){
+  if(!list.length) return `<div class="empty">아직 올린 ${unit}이 없습니다.</div>`;
+  const cols = COLS[k], weeks = new Map(), hasViews = cols.some(c=>c[1]==="views");
+  list.forEach(p=>{ const w=weekOf(p.date); if(!weeks.has(w.key)) weeks.set(w.key,{...w,items:[]}); weeks.get(w.key).items.push(p); });
+  return [...weeks.values()].sort((a,b)=>b.key-a.key).map((w,i)=>{
+    const items = w.items.sort((a,b)=>a.date<b.date?1:-1), vs = items.filter(p=>p.views!=null);
+    const tot = hasViews && vs.length ? ` · 조회 ${vs.some(p=>(p.approx||[]).includes("views"))?"약 ":""}${man(vs.reduce((s,p)=>s+p.views,0))}` : "";
+    return `<details class="wk"${i===0?" open":""}><summary><span>${w.label}<small>${w.range} · ${unit} ${items.length}개${tot}</small></span></summary>
+      <div class="scroll"><table><tr><th>제목</th><th>게시일</th>${cols.map(c=>`<th class="${c[1]==="status"?"":"r"}">${c[0]}</th>`).join("")}</tr>
+      ${items.map(p=>`<tr><td class="t">${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>`:esc(p.title)}</td><td>${dm(p.date)}</td>${cols.map(c=>`<td class="${c[1]==="status"?"":"r"}">${cell(p,c)}</td>`).join("")}</tr>`).join("")}
+      </table></div></details>`;}).join("");
+}
+const POST_NOTE = {
+  yt: () => `조회수는 스튜디오 콘텐츠 목록, 노출 클릭률·본 비율(쇼츠의 '계속 시청함')·평균 시청은 스튜디오 분석에서 직접 확인한 값입니다 (${dm(BOARD.posts.checked.yt)} 확인). 스튜디오는 이틀 늦게 집계되어 최근 영상은 '집계 전'으로 두고 다음 확인 때 채웁니다.`,
+  ig: () => `조회수·도달(조회한 사람)은 인스타 인사이트에서 직접 확인한 값입니다 (${dm(BOARD.posts.checked.ig)} 확인). 인스타 웹 화면은 1만이 넘으면 반올림해서 보여 줘 '약'으로 표시했습니다.`,
+  ig2: () => `인사이트(조회수·도달·평균 시청 시간)는 @bdseasy.com_official 계정으로 로그인해야 보여서, 이 계정 인사이트를 확인한 뒤 채웁니다.`,
+  blog: () => `공감·댓글·공유는 블로그 공개 숫자로 매일 17시 자동 갱신됩니다. 글별 조회수는 블로그 주인 통계에서만 보입니다.`,
+  th: () => `스레드 공식 통계에서 매일 17시 자동으로 가져옵니다. 남의 글을 리포스트한 것은 뺐습니다.`,
+  clip: () => `클립 공개 숫자로 매일 17시 자동 갱신됩니다.`
+};
+
 function drawChannel(k){
-  const v = document.getElementById("view"), c = BOARD.channels[k], C = CFG[k], r = last(k)||{};
+  const v = document.getElementById("view"), c = BOARD.channels[k], C = CFG[k], r = last(k)||{}, vw = viewOf(k);
   const link = c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.handle||c.url)}</a>` : esc(c.handle||"주소 등록 전");
-  const posts = [...BOARD.posts[k]].sort((a,b)=>a.date<b.date?1:-1);
+  const posts = BOARD.posts[k]||[], note = POST_NOTE[k];
+  const list = k==="yt"
+    ? ["롱폼","쇼츠"].map(t=>{ const ps=posts.filter(p=>p.type===t), up=ps.filter(p=>p.status!=="예약됨").length;
+        return `<div class="grp"><h3 style="font-size:14px">${t} <small>업로드 완료 ${up}개 · 예약됨 ${ps.length-up}개</small></h3>${weekBoxes(k,ps,"영상")}</div>`; }).join("")
+    : weekBoxes(k, posts, C.post);
   v.innerHTML = `
     <p class="note">${C.name} · ${link}${c.title?` · ${esc(c.title)}`:""} · ${c.opened?`${c.opened} 개설 (D+${dPlus(c.opened)})`:"아직 개설 전"}</p>
     <div class="row kpis">
       ${kpi(C.fol, fmt(r.f), gainTxt(gain7(k,"f")))}
       ${kpi(`올린 ${C.post}`, fmt(r.p), gainTxt(gain7(k,"p")))}
-      ${kpi(C.view, fmt(r.v), gainTxt(gain7(k,"v")))}
-      ${kpi("셋팅 진행", `${setupDone(k)}/${BOARD.setup[k].length}`, `<div class="na">아래 체크리스트</div>`)}
+      ${kpi(C.view, vw.txt, vw.posts ? `<div class="na">게시물별 조회 합계</div>` : gainTxt(gain7(k,"v")))}
     </div>
     <div class="row chs">
       <div class="card"><h3>${C.fol} 추이 <small>개설일부터</small></h3>
         ${BOARD.daily[k].length ? `<div class="chart"><canvas id="cF"></canvas></div>` : `<div class="empty">개설한 날부터 기록합니다.</div>`}</div>
       <div class="card"><h3>${C.view} 추이 <small>개설일부터</small></h3>
-        ${BOARD.daily[k].length ? `<div class="chart"><canvas id="cV"></canvas></div>` : `<div class="empty">첫 ${C.post}을 올리면 그려집니다.</div>`}</div>
+        ${BOARD.daily[k].some(x=>x.v!=null&&x.v>0) ? `<div class="chart"><canvas id="cV"></canvas></div>` : `<div class="empty">${vw.posts?"채널 전체 누적 조회는 공개되지 않아 게시물별 숫자로 봅니다 (아래 표).":`첫 ${C.post}을 올리면 그려집니다.`}</div>`}</div>
     </div>
-    <div class="card" style="margin-bottom:16px"><h3>셋팅 체크리스트 <small>수강생 매뉴얼과 같은 순서</small></h3>
-      <ul class="check">${BOARD.setup[k].map(([t,d])=>`<li class="${d?"done":""}"><span class="box" style="${d?`background:${C.color}`:""}">${d?"✓":""}</span><span class="t">${esc(t)}</span><span class="when">${d?md(d):""}</span></li>`).join("")}</ul>
-    </div>
-    <div class="card"><h3>올린 ${C.post} <small>${posts.length}개</small></h3>
-      ${posts.length ? `<div class="scroll"><table><tr><th>날짜</th><th>제목</th><th>종류</th><th class="r">조회</th><th class="r">좋아요</th><th class="r">댓글</th></tr>
-        ${posts.map(p=>`<tr><td>${md(p.date)}</td><td class="t">${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>`:esc(p.title)}</td><td>${esc(p.type||"")}</td><td class="r">${fmt(p.views)}</td><td class="r">${fmt(p.likes)}</td><td class="r">${fmt(p.comments)}</td></tr>`).join("")}
-      </table></div>` : `<div class="empty">아직 올린 ${C.post}이 없습니다.</div>`}
+    <div class="card"><h3>올린 ${C.post} <small>${posts.length}개 · 주차를 누르면 목록이 열립니다</small></h3>
+      ${list}
+      ${note && posts.length ? `<div class="na" style="margin-top:8px;line-height:1.6">${note()}</div>` : ""}
     </div>`;
   const a = BOARD.daily[k];
   if(a.length){
     lineChart("cF", [{label:C.fol, data:a.map(x=>x.f), borderColor:C.color, backgroundColor:C.color, tension:.25, spanGaps:true}], a.map(x=>md(x.d)));
-    lineChart("cV", [{label:C.view, data:a.map(x=>x.v), borderColor:C.color, backgroundColor:C.color, tension:.25, spanGaps:true}], a.map(x=>md(x.d)));
+    if(a.some(x=>x.v!=null&&x.v>0)) lineChart("cV", [{label:C.view, data:a.map(x=>x.v), borderColor:C.color, backgroundColor:C.color, tension:.25, spanGaps:true}], a.map(x=>md(x.d)));
   }
 }
 

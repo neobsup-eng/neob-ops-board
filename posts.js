@@ -1,0 +1,403 @@
+// tools/ops_board_posts.py 가 블로그·스레드·클립을 다시 씀. 유튜브·인스타·틱톡은 크롬으로 확인한 값을 손으로 고침
+BOARD.posts = {
+ "updated": "2026-12-12 12:05",
+ "checked": {
+  "yt": "2026-12-12 12:10",
+  "ig": "2026-12-12 12:20"
+ },
+ "blog": [
+  {
+   "date": "2026-12-11 17:25",
+   "title": "전세보증금 반환보증 가입했는데 계약기간 중 경매로 넘어가면 보증금 돌려받을 수 있을까?",
+   "url": "https://blog.naver.com/budongsanis/224512668409",
+   "type": "글",
+   "likes": 1,
+   "comments": 0,
+   "shares": 2
+  },
+  {
+   "date": "2026-12-11 10:43",
+   "title": "공인중개사 세금 기초, 개업 첫해 세금 달력과 사업자등록부터 부가세 신고까지",
+   "url": "https://blog.naver.com/budongsanis/224512169968",
+   "type": "글",
+   "likes": 1,
+   "comments": 0,
+   "shares": 1
+  },
+  {
+   "date": "2026-12-10 15:13",
+   "title": "다가구주택 선순위 보증금 대법원 판결, 중개사의 책임은?",
+   "url": "https://blog.naver.com/budongsanis/224511239885",
+   "type": "글",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-10 14:07",
+   "title": "공동중개 하는 법, 처음 공동중개 할 때 확인할 4가지와 중개보수 나누기",
+   "url": "https://blog.naver.com/budongsanis/224511149063",
+   "type": "글",
+   "likes": 1,
+   "comments": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-09 18:42",
+   "title": "[부동산이즈] 신규 가맹점 대표님 업무 매뉴얼 교육, 그 네 번째 시간 - 분쟁을 피하자!",
+   "url": "https://blog.naver.com/budongsanis/224510194349",
+   "type": "글",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-09 11:34",
+   "title": "2026 세법 개정안 국회 통과, 집 한 채 가진 사람이 알아야 할 변화 5가지 (종부세 14억. 거주 기간 공제)",
+   "url": "https://blog.naver.com/budongsanis/224509651069",
+   "type": "글",
+   "likes": 1,
+   "comments": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-08 18:11",
+   "title": "등기부등본 보는 법, 이 단어 보이면 전세 계약 멈추세요 (근린생활시설. 가압류. 임차권 등기)",
+   "url": "https://blog.naver.com/budongsanis/224508854860",
+   "type": "글",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0
+  }
+ ],
+ "ig": [
+  {
+   "date": "2026-12-11 13:59",
+   "title": "이런 중개사와 계약하지 마세요! (전세사기 서류 7가지)",
+   "url": "https://www.instagram.com/neob_zip/reel/Dgy7MXKPi48/",
+   "type": "릴스",
+   "views": 12000,
+   "reach": 10000,
+   "approx": [
+    "views",
+    "reach"
+   ],
+   "avg": null
+  },
+  {
+   "date": "2026-12-10 16:05",
+   "title": "집 수리비, 모르고 내면 나만 손해! (보일러 고장)",
+   "url": "https://www.instagram.com/neob_zip/reel/Dgwk7wzv2Uv/",
+   "type": "릴스",
+   "views": 1161,
+   "reach": 1046,
+   "avg": null
+  },
+  {
+   "date": "2026-12-09 15:58",
+   "title": "대출 금리 1% 차이, 600만원 손해!",
+   "url": "https://www.instagram.com/neob_zip/reel/Dgt_QfKgOWO/",
+   "type": "릴스",
+   "views": 16000,
+   "reach": 14000,
+   "approx": [
+    "views",
+    "reach"
+   ],
+   "avg": null
+  },
+  {
+   "date": "2026-12-08 19:00",
+   "title": "중개사가 괜찮다고 해도, 등기부에 이 단어 있으면 계약금 보내면 안 됩니다",
+   "url": "https://www.instagram.com/neob_zip/reel/DgrvUUuvWn6/",
+   "type": "릴스",
+   "views": 6933,
+   "reach": 6185,
+   "avg": null
+  }
+ ],
+ "ig2": [
+  {
+   "date": "2026-12-12 11:55",
+   "title": "중개사님, 계약서 한 줄 때문에 과태료·행정처분까지 갈 수 있어요",
+   "url": "https://www.instagram.com/bdseasy.com_official/reel/Dg1R2ZiO_S1/",
+   "type": "릴스",
+   "views": null,
+   "reach": null,
+   "avg": null
+  }
+ ],
+ "th": [
+  {
+   "date": "2026-12-12 09:05",
+   "title": "계약서 쓰는 날",
+   "url": "https://www.threads.com/@neob_zip/post/Dg0-bZ4D4WN",
+   "type": "글",
+   "views": 7,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-11 20:30",
+   "title": "12월도 벌써 반 왔네.",
+   "url": "https://www.threads.com/@neob_zip/post/Dgzn_tBEUls",
+   "type": "글",
+   "views": 1,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-11 12:47",
+   "title": "전세 계약 전에 등기부등본만 보고 끝내셨나요?",
+   "url": "https://www.threads.com/@neob_zip/post/DgyzDlnijcq",
+   "type": "영상",
+   "views": 19,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-11 09:11",
+   "title": "집 보고 나와서",
+   "url": "https://www.threads.com/@neob_zip/post/DgyaS7sET01",
+   "type": "글",
+   "views": 5,
+   "likes": 1,
+   "replies": 1,
+   "reposts": 1,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-10 20:39",
+   "title": "오늘은 일찍 자야지.",
+   "url": "https://www.threads.com/@neob_zip/post/DgxEQImFonO",
+   "type": "글",
+   "views": 1,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-10 15:49",
+   "title": "월세 사는데 보일러가 멈췄다면, 수리비는 누가 낼까요?",
+   "url": "https://www.threads.com/@neob_zip/post/DgwjCebNNsK",
+   "type": "영상",
+   "views": 5,
+   "likes": 1,
+   "replies": 0,
+   "reposts": 1,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-10 09:05",
+   "title": "이사 업체는",
+   "url": "https://www.threads.com/@neob_zip/post/Dgv03SGjzav",
+   "type": "글",
+   "views": 11,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-09 16:54",
+   "title": "오늘은 네오비 마스터 9주차 강의중!📚",
+   "url": "https://www.threads.com/@neob_zip/post/DguFyhFGUZY",
+   "type": "여러 장",
+   "views": 5,
+   "likes": 1,
+   "replies": 0,
+   "reposts": 1,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-09 15:44",
+   "title": "서울 아파트 사려면 내 돈 얼마 있어야 할까?",
+   "url": "https://www.threads.com/@neob_zip/post/Dgt9sUXxL0R",
+   "type": "영상",
+   "views": 100,
+   "likes": 1,
+   "replies": 0,
+   "reposts": 1,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-08 19:03",
+   "title": "오늘은 공인중개사들을 대상으로 창업 강의를 다녀왔어! 🏢",
+   "url": "https://www.threads.com/@neob_zip/post/Dgrvtu1GtPV",
+   "type": "여러 장",
+   "views": 110,
+   "likes": 1,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0
+  }
+ ],
+ "tt": [
+  {
+   "date": "2026-12-08",
+   "title": "등기부에 이 단어 보이면 계약하지 마세요 (릴스와 같은 영상)",
+   "url": "https://www.tiktok.com/@neob_zip",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "type": "영상"
+  }
+ ],
+ "yt": [
+  {
+   "date": "2026-12-13 19:00",
+   "title": "🏡 50·60대 챗GPT 사용법, 은퇴 후 전원주택 어디가 좋을까? 🗺️ | 챗GPT 왕초보 ①",
+   "url": "https://www.youtube.com/shorts/6UlrFkEJ5ks",
+   "type": "쇼츠",
+   "status": "예약됨",
+   "views": null,
+   "ctr": null,
+   "viewed": null,
+   "avg": null
+  },
+  {
+   "date": "2026-12-12",
+   "title": "📸 50·60대 제미나이 사용법, 내 사진으로 인생 화보 만들기 👗 | 제미나이 왕초보 ②",
+   "url": "https://www.youtube.com/shorts/S3DanXRSROM",
+   "type": "쇼츠",
+   "status": "예약됨",
+   "views": null,
+   "ctr": null,
+   "viewed": null,
+   "avg": null
+  },
+  {
+   "date": "2026-12-12",
+   "title": "🚗 50·60대 제미나이 사용법, 주말 나들이 코스 AI가 다 짜 줍니다 🌳 | 제미나이 왕초보 ③",
+   "url": "https://www.youtube.com/shorts/iOj89UWuQ-4",
+   "type": "쇼츠",
+   "status": "업로드 완료",
+   "views": 204,
+   "ctr": null,
+   "viewed": null,
+   "avg": null,
+   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "🏔️ 50·60대 제미나이 사진 만들기, 여권 없이 스위스 여행? ✈️ | 제미나이 왕초보 ①",
+   "url": "https://www.youtube.com/shorts/7iUXDfFv4kQ",
+   "type": "쇼츠",
+   "status": "업로드 완료",
+   "views": 17,
+   "ctr": null,
+   "viewed": null,
+   "avg": null,
+   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "전세사기 예방, 이 서류 안 챙겨주는 중개사와 계약하지 마세요",
+   "url": "https://www.youtube.com/shorts/8xLGKZ9EmIY",
+   "type": "쇼츠",
+   "status": "업로드 완료",
+   "views": 1420,
+   "ctr": null,
+   "viewed": 40.2,
+   "avg": "0:31",
+   "note": "스튜디오 고급 모드 12/10까지 집계 (12/12 확인)"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "50·60대 제미나이 무료 사용법 | 가입 없이 AI 비서 만들기 (AI 왕초보 탈출 1편)",
+   "url": "https://www.youtube.com/watch?v=gU6f94XZBA8",
+   "type": "롱폼",
+   "status": "업로드 완료",
+   "views": 172,
+   "ctr": 2.9,
+   "viewed": null,
+   "avg": "3:47",
+   "note": "스튜디오 고급 모드 12/10까지 집계 (12/12 확인)"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "월세 보일러 고장, 집주인이 고칠까 세입자가 고칠까?",
+   "url": "https://www.youtube.com/shorts/UEHF_-fG0hI",
+   "type": "쇼츠",
+   "status": "업로드 완료",
+   "views": 1127,
+   "ctr": 0.0,
+   "viewed": 17.7,
+   "avg": "0:25",
+   "note": "스튜디오 고급 모드 12/10까지 집계 (12/12 확인)"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "대출 금리 1% 차이, 600만원 손해! 서울 아파트 생애최초 내돈 계산",
+   "url": "https://www.youtube.com/shorts/KOsL812CAwg",
+   "type": "쇼츠",
+   "status": "업로드 완료",
+   "views": 199,
+   "ctr": 10.0,
+   "viewed": 9.3,
+   "avg": "0:20",
+   "note": "스튜디오 고급 모드 12/10까지 집계 (12/12 확인)"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "등기부에 이 단어 보이면 절대 계약하지 마세요",
+   "url": "https://www.youtube.com/shorts/JD6cGqP_Rmk",
+   "type": "쇼츠",
+   "status": "업로드 완료",
+   "views": 1229,
+   "ctr": 10.3,
+   "viewed": 36.5,
+   "avg": "0:24",
+   "note": "스튜디오 고급 모드 12/10까지 집계 (12/12 확인)"
+  }
+ ],
+ "clip": [
+  {
+   "date": "2026-12-11 12:49",
+   "title": "🙋‍♀️ 전세사기 예방, 전입세대확인서·확정일자 부여현황까지 확인하셨나요?",
+   "url": "https://clip.naver.com/@neob_zip",
+   "type": "클립",
+   "sec": 41,
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "date": "2026-12-10 15:49",
+   "title": "🙋‍♀️ 월세·전세 보일러 고장, 집주인이 고칠까 세입자가 고칠까?",
+   "url": "https://clip.naver.com/@neob_zip",
+   "type": "클립",
+   "sec": 26,
+   "views": 4,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "date": "2026-12-09 15:44",
+   "title": "🙋‍♀️ 서울 아파트를 사려면 내돈 얼마 있어야 할까?",
+   "url": "https://clip.naver.com/@neob_zip",
+   "type": "클립",
+   "sec": 27,
+   "views": 90,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "date": "2026-12-08 18:41",
+   "title": "중개사가 괜찮다고 해도, 등기부에 이 단어 있으면 계약금 보내면 안 됩니다 🚨",
+   "url": "https://clip.naver.com/@neob_zip",
+   "type": "클립",
+   "sec": 32,
+   "views": 56,
+   "likes": 0,
+   "comments": 0
+  }
+ ]
+};
