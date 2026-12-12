@@ -1,12 +1,21 @@
 // tools/ops_board_posts.py 가 블로그·스레드·클립을 다시 씀. 유튜브·인스타·틱톡은 크롬으로 확인한 값을 손으로 고침
 BOARD.posts = {
- "updated": "2026-12-12 12:50",
+ "updated": "2026-12-12 17:01",
  "checked": {
   "yt": "2026-12-12 12:10",
   "ig": "2026-12-12 12:37",
   "tt": "2026-12-12 12:40"
  },
  "blog": [
+  {
+   "date": "2026-12-12 13:40",
+   "title": "12월 17일 허위 매물 규제 시행, 중개사무소가 바꿀 광고 원칙",
+   "url": "https://blog.naver.com/budongsanis/224513456752",
+   "type": "글",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0
+  },
   {
    "date": "2026-12-11 17:25",
    "title": "전세보증금 반환보증 가입했는데 계약기간 중 경매로 넘어가면 보증금 돌려받을 수 있을까?",
@@ -131,7 +140,7 @@ BOARD.posts = {
    "title": "계약서 쓰는 날",
    "url": "https://www.threads.com/@neob_zip/post/Dg0-bZ4D4WN",
    "type": "글",
-   "views": 11,
+   "views": 12,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -153,7 +162,7 @@ BOARD.posts = {
    "title": "전세 계약 전에 등기부등본만 보고 끝내셨나요?",
    "url": "https://www.threads.com/@neob_zip/post/DgyzDlnijcq",
    "type": "영상",
-   "views": 20,
+   "views": 21,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -230,7 +239,7 @@ BOARD.posts = {
    "title": "오늘은 공인중개사들을 대상으로 창업 강의를 다녀왔어! 🏢",
    "url": "https://www.threads.com/@neob_zip/post/Dgrvtu1GtPV",
    "type": "여러 장",
-   "views": 110,
+   "views": 111,
    "likes": 1,
    "replies": 0,
    "reposts": 0,
@@ -308,7 +317,7 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/iOj89UWuQ-4",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 383,
+   "views": 470,
    "ctr": null,
    "viewed": null,
    "avg": null,
@@ -343,7 +352,7 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/8xLGKZ9EmIY",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 1419,
+   "views": 1508,
    "ctr": "-",
    "viewed": 40.2,
    "avg": "0:31",
@@ -406,8 +415,8 @@ BOARD.posts = {
    "type": "클립",
    "sec": 41,
    "views": 1,
-   "likes": 0,
-   "comments": 0
+   "viewers": 1,
+   "src": "통합검색 100%"
   },
   {
    "date": "2026-12-10 15:49",
@@ -416,8 +425,8 @@ BOARD.posts = {
    "type": "클립",
    "sec": 26,
    "views": 4,
-   "likes": 0,
-   "comments": 0
+   "viewers": 4,
+   "src": "통합검색 100%"
   },
   {
    "date": "2026-12-09 15:44",
@@ -425,9 +434,9 @@ BOARD.posts = {
    "url": "https://clip.naver.com/@neob_zip",
    "type": "클립",
    "sec": 27,
-   "views": 90,
-   "likes": 0,
-   "comments": 0
+   "views": 94,
+   "viewers": 43,
+   "src": "통합검색 86% · 클립검색 14%"
   },
   {
    "date": "2026-12-08 18:41",
@@ -435,9 +444,9 @@ BOARD.posts = {
    "url": "https://clip.naver.com/@neob_zip",
    "type": "클립",
    "sec": 32,
-   "views": 56,
-   "likes": 0,
-   "comments": 0
+   "views": 58,
+   "viewers": 30,
+   "src": "통합검색 96% · 클립검색 4%"
   }
  ]
 };
