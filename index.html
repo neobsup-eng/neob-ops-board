@@ -109,10 +109,8 @@ function gain7(k, f){
 // 누적 조회: 매일 수집 값이 없으면(인스타·스레드·클립은 채널 누적 조회가 공개 안 됨) 게시물별 조회 합계로
 const man = n => n>=10000 ? `${(n/10000).toFixed(1).replace(/\.0$/,"")}만` : fmt(n);
 function viewOf(k){
-  const r = last(k)||{};
-  if(r.v!=null) return {v:r.v, txt:fmt(r.v)};
-  const ps = (BOARD.posts[k]||[]).filter(p=>p.views!=null);
-  if(!ps.length) return {v:null, txt:"-"};
+  const r = last(k)||{}, pub = (BOARD.posts[k]||[]).filter(p=>p.status!=="예약됨"), ps = pub.filter(p=>p.views!=null);
+  if(!(ps.length && ps.length===pub.length)) return r.v!=null ? {v:r.v, txt:fmt(r.v)} : {v:null, txt:"-"};
   const v = ps.reduce((s,p)=>s+p.views,0), ap = ps.some(p=>(p.approx||[]).includes("views"));
   return {v, txt:ap?`약 ${man(v)}`:fmt(v), posts:true};
 }
@@ -152,7 +150,7 @@ function drawAll(){
   const v = document.getElementById("view");
   const totF = CH.reduce((s,k)=>s+((last(k)||{}).f||0),0);
   const totP = CH.reduce((s,k)=>s+((last(k)||{}).p||0),0);
-  const totV = CH.reduce((s,k)=>s+(viewOf(k).v||0),0);
+  const totV = CH.reduce((s,k)=>s+(viewOf(k).v||0),0), totAp = CH.some(k=>viewOf(k).txt.startsWith("약"));
   const opened = CH.filter(k=>BOARD.channels[k].opened);
   const withData = opened.filter(k=>BOARD.daily[k].length);
   v.innerHTML = `
@@ -161,7 +159,7 @@ function drawAll(){
       ${kpi("개설한 채널", `${opened.length}<small style="font-size:15px;color:var(--mute)"> / ${CH.length}</small>`, `<div class="na">운영 중인 채널</div>`)}
       ${kpi("전체 팔로워·구독자·이웃", fmt(totF), `<div class="na">6개 채널 합계</div>`)}
       ${kpi("올린 콘텐츠", fmt(totP), `<div class="na">글·게시물·영상 합계</div>`)}
-      ${kpi("누적 조회", fmt(totV), `<div class="na">6개 채널 합계</div>`)}
+      ${kpi("누적 조회", (totAp?"약 ":"")+fmt(totV), `<div class="na">6개 채널 합계${totAp?" (틱톡 1편은 스튜디오 반올림 값)":""}</div>`)}
     </div>
     <div class="card" style="margin-bottom:16px"><h3>팔로워·구독자 추이 <small>채널별 선 + 합계 점선</small></h3>
       ${withData.length ? `<div class="chart"><canvas id="cAll"></canvas></div>` : `<div class="empty">채널을 개설하면 첫날(0명)부터 선이 그려집니다.</div>`}
@@ -222,7 +220,7 @@ function weekBoxes(k, list, unit){
       </table></div></details>`;}).join("");
 }
 const POST_NOTE = {
-  yt: () => `조회수는 스튜디오 콘텐츠 목록, 노출 클릭률·본 비율(쇼츠의 '계속 시청함')·평균 시청은 스튜디오 분석에서 직접 확인한 값입니다 (${dm(BOARD.posts.checked.yt)} 확인). 스튜디오는 이틀 늦게 집계되어 최근 영상은 '집계 전'으로 두고 다음 확인 때 채웁니다.`,
+  yt: () => `조회수·상태는 유튜브 공개 페이지에서 매일 17시 자동 갱신, 노출 클릭률·본 비율(쇼츠의 '계속 시청함')·평균 시청은 스튜디오 분석에서 직접 확인한 값입니다 (${dm(BOARD.posts.checked.yt)} 확인). 스튜디오는 이틀 늦게 집계되어 최근 영상은 '집계 전'으로 두고 다음 확인 때 채웁니다.`,
   ig: () => `조회수·도달(조회한 사람)·평균 시청 시간·저장은 인스타 앱 인사이트에서 직접 확인한 값입니다 (${dm(BOARD.posts.checked.ig)} ${BOARD.posts.checked.ig.slice(11)} 기준).`,
   ig2: () => `인사이트(조회수·도달·평균 시청 시간·저장)는 @bdseasy.com_official 계정으로 로그인해야 보여서, 이 계정 인사이트를 확인한 뒤 채웁니다.`,
   blog: () => `공감·댓글·공유는 블로그 공개 숫자로 매일 17시 자동 갱신됩니다. 글별 조회수는 블로그 주인 통계에서만 보입니다.`,

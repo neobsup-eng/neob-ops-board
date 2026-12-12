@@ -1,6 +1,6 @@
 // tools/ops_board_posts.py 가 블로그·스레드·클립을 다시 씀. 유튜브·인스타·틱톡은 크롬으로 확인한 값을 손으로 고침
 BOARD.posts = {
- "updated": "2026-12-12 12:05",
+ "updated": "2026-12-12 12:50",
  "checked": {
   "yt": "2026-12-12 12:10",
   "ig": "2026-12-12 12:37",
@@ -131,7 +131,7 @@ BOARD.posts = {
    "title": "계약서 쓰는 날",
    "url": "https://www.threads.com/@neob_zip/post/Dg0-bZ4D4WN",
    "type": "글",
-   "views": 7,
+   "views": 11,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -153,7 +153,7 @@ BOARD.posts = {
    "title": "전세 계약 전에 등기부등본만 보고 끝내셨나요?",
    "url": "https://www.threads.com/@neob_zip/post/DgyzDlnijcq",
    "type": "영상",
-   "views": 19,
+   "views": 20,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -303,6 +303,18 @@ BOARD.posts = {
    "avg": null
   },
   {
+   "date": "2026-12-12 11:00",
+   "title": "🚗 50·60대 제미나이 사용법, 주말 나들이 코스 AI가 다 짜 줍니다 🌳 | 제미나이 왕초보 ③",
+   "url": "https://www.youtube.com/shorts/iOj89UWuQ-4",
+   "type": "쇼츠",
+   "status": "업로드 완료",
+   "views": 383,
+   "ctr": null,
+   "viewed": null,
+   "avg": null,
+   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+  },
+  {
    "date": "2026-12-12",
    "title": "📸 50·60대 제미나이 사용법, 내 사진으로 인생 화보 만들기 👗 | 제미나이 왕초보 ②",
    "url": "https://www.youtube.com/shorts/S3DanXRSROM",
@@ -314,19 +326,7 @@ BOARD.posts = {
    "avg": null
   },
   {
-   "date": "2026-12-12",
-   "title": "🚗 50·60대 제미나이 사용법, 주말 나들이 코스 AI가 다 짜 줍니다 🌳 | 제미나이 왕초보 ③",
-   "url": "https://www.youtube.com/shorts/iOj89UWuQ-4",
-   "type": "쇼츠",
-   "status": "업로드 완료",
-   "views": 204,
-   "ctr": null,
-   "viewed": null,
-   "avg": null,
-   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
-  },
-  {
-   "date": "2026-12-11",
+   "date": "2026-12-11 19:00",
    "title": "🏔️ 50·60대 제미나이 사진 만들기, 여권 없이 스위스 여행? ✈️ | 제미나이 왕초보 ①",
    "url": "https://www.youtube.com/shorts/7iUXDfFv4kQ",
    "type": "쇼츠",
@@ -338,31 +338,31 @@ BOARD.posts = {
    "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-11 12:47",
    "title": "전세사기 예방, 이 서류 안 챙겨주는 중개사와 계약하지 마세요",
    "url": "https://www.youtube.com/shorts/8xLGKZ9EmIY",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 1420,
-   "ctr": null,
+   "views": 1419,
+   "ctr": "-",
    "viewed": 40.2,
    "avg": "0:31",
    "note": "스튜디오 고급 모드 12/10까지 집계 (12/12 확인)"
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-10 19:30",
    "title": "50·60대 제미나이 무료 사용법 | 가입 없이 AI 비서 만들기 (AI 왕초보 탈출 1편)",
    "url": "https://www.youtube.com/watch?v=gU6f94XZBA8",
    "type": "롱폼",
    "status": "업로드 완료",
-   "views": 172,
+   "views": 169,
    "ctr": 2.9,
    "viewed": null,
    "avg": "3:47",
    "note": "스튜디오 고급 모드 12/10까지 집계 (12/12 확인)"
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-10 15:49",
    "title": "월세 보일러 고장, 집주인이 고칠까 세입자가 고칠까?",
    "url": "https://www.youtube.com/shorts/UEHF_-fG0hI",
    "type": "쇼츠",
@@ -374,7 +374,7 @@ BOARD.posts = {
    "note": "스튜디오 고급 모드 12/10까지 집계 (12/12 확인)"
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-09 15:44",
    "title": "대출 금리 1% 차이, 600만원 손해! 서울 아파트 생애최초 내돈 계산",
    "url": "https://www.youtube.com/shorts/KOsL812CAwg",
    "type": "쇼츠",
@@ -386,7 +386,7 @@ BOARD.posts = {
    "note": "스튜디오 고급 모드 12/10까지 집계 (12/12 확인)"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-08 18:46",
    "title": "등기부에 이 단어 보이면 절대 계약하지 마세요",
    "url": "https://www.youtube.com/shorts/JD6cGqP_Rmk",
    "type": "쇼츠",
