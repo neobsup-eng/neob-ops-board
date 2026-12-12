@@ -7,7 +7,7 @@
 <title>NEO-B BIZ ACADEMY 실전 운영보드</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <!-- 숫자 파일은 열 때마다 새로 받기 (GitHub Pages가 10분간 옛 파일을 보여 주는 것 방지) -->
-<script>const T = Date.now(); document.write(`<script src="data.js?t=${T}"><\/script><script src="log.js?t=${T}"><\/script><script src="posts.js?t=${T}"><\/script>`);</script>
+<script>const T = Date.now(); document.write(`<script src="data.js?t=${T}"><\/script><script src="posts.js?t=${T}"><\/script>`);</script>
 <style>
   :root { --bg:#f6f7f9; --card:#fff; --ink:#1c2430; --mute:#6b7685; --line:#e4e7ec; --brand:#E8B04B; }
   * { box-sizing:border-box; }
@@ -85,13 +85,12 @@ const CFG = {
   th:   {name:"스레드",        color:"#7c3aed", fol:"팔로워", post:"글",   view:"누적 조회"},
   tt:   {name:"틱톡",          color:"#111827", fol:"팔로워", post:"영상", view:"누적 조회"},
   yt:   {name:"유튜브",        color:"#e03131", fol:"구독자", post:"영상", view:"누적 조회"},
-  clip: {name:"네이버 클립",   color:"#0891b2", fol:"팔로워", post:"클립", view:"누적 조회"},
-  log:  {name:"운영 기록"}
+  clip: {name:"네이버 클립",   color:"#0891b2", fol:"팔로워", post:"클립", view:"누적 조회"}
 };
 const CH = ["blog","ig","th","tt","yt","clip"];
 // 6채널 증거와 따로 보는 계정 (2026-12-12 대표님 지시: 인스타2 = 부동산이지 홍보용 @bdseasy.com_official) — 종합 합계·D+·개설 수에는 안 넣음
 const EXTRA = ["ig2"];
-// 주소 끝에 #yt / #ig / #log 등을 붙이면 그 탭으로 바로 열림 (보고 캡처용)
+// 주소 끝에 #yt / #ig 등을 붙이면 그 탭으로 바로 열림 (보고 캡처용)
 let tab = CFG[location.hash.slice(1)] ? location.hash.slice(1) : "all", charts = [];
 
 const fmt = n => n==null ? "-" : Math.round(n).toLocaleString("ko-KR");
@@ -188,7 +187,7 @@ const COLS = {
   ig:   [["조회수","views"],["도달","reach"],["평균 시청 시간","avg"]],
   ig2:  [["조회수","views"],["도달","reach"],["평균 시청 시간","avg"]],
   th:   [["조회","views"],["좋아요","likes"],["답글","replies"],["리포스트","reposts"],["공유","shares"]],
-  tt:   [["조회","views"],["좋아요","likes"],["댓글","comments"]],
+  tt:   [["조회수","views"],["좋아요","likes"],["댓글","comments"],["공유","shares"],["평균 시청","avg"],["끝까지 본 비율","full","%"]],
   yt:   [["상태","status"],["조회수","views"],["노출 클릭률","ctr","%"],["본 비율","viewed","%"],["평균 시청","avg"]],
   clip: [["조회수","views"],["좋아요","likes"],["댓글","comments"]]
 };
@@ -228,6 +227,7 @@ const POST_NOTE = {
   ig2: () => `인사이트(조회수·도달·평균 시청 시간)는 @bdseasy.com_official 계정으로 로그인해야 보여서, 이 계정 인사이트를 확인한 뒤 채웁니다.`,
   blog: () => `공감·댓글·공유는 블로그 공개 숫자로 매일 17시 자동 갱신됩니다. 글별 조회수는 블로그 주인 통계에서만 보입니다.`,
   th: () => `스레드 공식 통계에서 매일 17시 자동으로 가져옵니다. 남의 글을 리포스트한 것은 뺐습니다.`,
+  tt: () => `틱톡 스튜디오 게시물·분석 화면에서 직접 확인한 값입니다 (${dm(BOARD.posts.checked.tt)} 확인). 스튜디오가 1만이 넘으면 '23K'처럼 반올림해서 보여 줘 '약'으로 표시했습니다.`,
   clip: () => `클립 공개 숫자로 매일 17시 자동 갱신됩니다.`
 };
 
@@ -263,21 +263,10 @@ function drawChannel(k){
   }
 }
 
-function drawLog(){
-  const list = [...BOARD.log].sort((a,b)=>a.date<b.date?1:-1);
-  document.getElementById("view").innerHTML = `
-    <p class="note">채널을 열고 셋팅하고 콘텐츠를 올린 날마다 남긴 기록입니다. 작업 화면은 모두 녹화해 두었고, 정리된 과정은 수강생 매뉴얼(영상·홈페이지 글)로 이어집니다.</p>
-    <div class="card"><h3>운영 기록 <small>${list.length}건</small></h3>
-      ${list.length ? `<div class="scroll"><table><tr><th>날짜</th><th>채널</th><th>한 일</th><th>녹화</th><th>매뉴얼</th></tr>
-        ${list.map(x=>`<tr><td>${md(x.date)}</td><td>${CFG[x.ch]?`<span class="pill" style="background:${CFG[x.ch].color||"#6b7685"}">${CFG[x.ch].name}</span>`:x.ch==="all"?`<span class="pill" style="background:#6b7685">전체</span>`:esc(x.ch)}</td><td class="t">${esc(x.what)}</td><td>${esc(x.rec||"-")}</td><td class="t">${x.link?`<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.manual||"보기")}</a>`:esc(x.manual||"정리 중")}</td></tr>`).join("")}
-      </table></div>` : `<div class="empty">첫 채널을 개설하면 기록이 시작됩니다.</div>`}
-    </div>`;
-}
-
 function draw(){
   charts.forEach(c=>c.destroy()); charts=[];
   renderTabs();
-  if(tab==="all") drawAll(); else if(tab==="log") drawLog(); else drawChannel(tab);
+  if(tab==="all") drawAll(); else drawChannel(tab);
 }
 window.addEventListener("hashchange", ()=>{ const k=location.hash.slice(1); if(CFG[k] && k!==tab){ tab=k; draw(); } });
 header(); draw();

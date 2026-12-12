@@ -3,7 +3,8 @@ BOARD.posts = {
  "updated": "2026-12-12 12:05",
  "checked": {
   "yt": "2026-12-12 12:10",
-  "ig": "2026-12-12 12:20"
+  "ig": "2026-12-12 12:20",
+  "tt": "2026-12-12 12:40"
  },
  "blog": [
   {
@@ -241,13 +242,55 @@ BOARD.posts = {
  ],
  "tt": [
   {
-   "date": "2026-12-08",
-   "title": "등기부에 이 단어 보이면 계약하지 마세요 (릴스와 같은 영상)",
-   "url": "https://www.tiktok.com/@neob_zip",
-   "views": null,
-   "likes": null,
-   "comments": null,
-   "type": "영상"
+   "date": "2026-12-11 13:56",
+   "title": "전세사기 예방, 이런 중개사와 계약하지 마세요",
+   "url": "https://www.tiktok.com/@neob_zip/video/7717905663334075700",
+   "type": "영상",
+   "views": 369,
+   "likes": 2,
+   "comments": 0,
+   "shares": 2,
+   "avg": "11.1초",
+   "full": 4.5
+  },
+  {
+   "date": "2026-12-10 16:00",
+   "title": "월세 보일러 고장, 집주인이 고칠까 세입자가 고칠까?",
+   "url": "https://www.tiktok.com/@neob_zip/video/7717566532741631250",
+   "type": "영상",
+   "views": 107,
+   "likes": 1,
+   "comments": 0,
+   "shares": 2,
+   "avg": "3.4초",
+   "full": 2.0
+  },
+  {
+   "date": "2026-12-09 15:54",
+   "title": "서울 아파트를 사려면 내돈 얼마 있어야 할까?",
+   "url": "https://www.tiktok.com/@neob_zip/video/7717194021453466881",
+   "type": "영상",
+   "views": 23000,
+   "approx": [
+    "views"
+   ],
+   "likes": 58,
+   "comments": 4,
+   "shares": 5,
+   "avg": "10.0초",
+   "full": 10.9
+  },
+  {
+   "date": "2026-12-08 18:59",
+   "title": "중개사가 괜찮다고 해도, 등기부에 이 단어 있으면 계약금 보내면 안 됩니다",
+   "url": "https://www.tiktok.com/@neob_zip/video/7716870586655313172",
+   "type": "영상",
+   "views": 1323,
+   "likes": 35,
+   "comments": 0,
+   "shares": 30,
+   "avg": "14.2초",
+   "full": 9.2
   }
  ],
  "yt": [
