@@ -3,7 +3,7 @@ BOARD.posts = {
  "updated": "2026-12-12 12:05",
  "checked": {
   "yt": "2026-12-12 12:10",
-  "ig": "2026-12-12 12:20",
+  "ig": "2026-12-12 12:37",
   "tt": "2026-12-12 12:40"
  },
  "blog": [
@@ -77,13 +77,10 @@ BOARD.posts = {
    "title": "이런 중개사와 계약하지 마세요! (전세사기 서류 7가지)",
    "url": "https://www.instagram.com/neob_zip/reel/Dgy7MXKPi48/",
    "type": "릴스",
-   "views": 12000,
-   "reach": 10000,
-   "approx": [
-    "views",
-    "reach"
-   ],
-   "avg": null
+   "views": 12747,
+   "reach": 10924,
+   "avg": "11초",
+   "saved": 439
   },
   {
    "date": "2026-12-10 16:05",
@@ -92,29 +89,28 @@ BOARD.posts = {
    "type": "릴스",
    "views": 1161,
    "reach": 1046,
-   "avg": null
+   "avg": "4초",
+   "saved": 6
   },
   {
    "date": "2026-12-09 15:58",
    "title": "대출 금리 1% 차이, 600만원 손해!",
    "url": "https://www.instagram.com/neob_zip/reel/Dgt_QfKgOWO/",
    "type": "릴스",
-   "views": 16000,
-   "reach": 14000,
-   "approx": [
-    "views",
-    "reach"
-   ],
-   "avg": null
+   "views": 16919,
+   "reach": 14183,
+   "avg": "10초",
+   "saved": 21
   },
   {
    "date": "2026-12-08 19:00",
    "title": "중개사가 괜찮다고 해도, 등기부에 이 단어 있으면 계약금 보내면 안 됩니다",
    "url": "https://www.instagram.com/neob_zip/reel/DgrvUUuvWn6/",
    "type": "릴스",
-   "views": 6933,
-   "reach": 6185,
-   "avg": null
+   "views": 6952,
+   "reach": 6196,
+   "avg": "7초",
+   "saved": 201
   }
  ],
  "ig2": [
@@ -125,7 +121,8 @@ BOARD.posts = {
    "type": "릴스",
    "views": null,
    "reach": null,
-   "avg": null
+   "avg": null,
+   "saved": null
   }
  ],
  "th": [
