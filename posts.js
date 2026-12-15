@@ -3,8 +3,8 @@ BOARD.posts = {
  "updated": "2026-12-15 17:01",
  "checked": {
   "yt": "2026-12-12 12:10",
-  "ig": "2026-12-12 12:37",
-  "tt": "2026-12-12 12:40"
+  "ig": "2026-12-15 17:10",
+  "tt": "2026-12-15 17:10"
  },
  "blog": [
   {
@@ -100,6 +100,16 @@ BOARD.posts = {
  ],
  "ig": [
   {
+   "date": "2026-12-15 16:09",
+   "title": "잔금날, 돈부터 보내지 마세요!",
+   "url": "https://www.instagram.com/neob_zip/reel/Dg9dSirvTLu/",
+   "type": "릴스",
+   "views": 255,
+   "reach": 135,
+   "avg": null,
+   "saved": 3
+  },
+  {
    "date": "2026-12-11 13:59",
    "title": "이런 중개사와 계약하지 마세요! (전세사기 서류 7가지)",
    "url": "https://www.instagram.com/neob_zip/reel/Dgy7MXKPi48/",
@@ -141,6 +151,16 @@ BOARD.posts = {
   }
  ],
  "ig2": [
+  {
+   "date": "2026-12-15 14:07",
+   "title": "중개사님, 공적장부 발급하다가 계약 준비 시간 다 쓰고 계신가요?",
+   "url": "https://www.instagram.com/bdseasy.com_official/reel/Dg9PapbTobt/",
+   "type": "릴스",
+   "views": null,
+   "reach": null,
+   "avg": null,
+   "saved": null
+  },
   {
    "date": "2026-12-12 11:55",
    "title": "중개사님, 계약서 한 줄 때문에 과태료·행정처분까지 갈 수 있어요",
@@ -320,6 +340,18 @@ BOARD.posts = {
   }
  ],
  "tt": [
+  {
+   "date": "2026-12-15 16:04",
+   "title": "잔금날, 돈부터 보내지 마세요!",
+   "url": "https://www.tiktok.com/@neob_zip/video/7719423003649445172",
+   "type": "영상",
+   "views": 12,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "avg": "4.0초",
+   "full": 0.0
+  },
   {
    "date": "2026-12-11 13:56",
    "title": "전세사기 예방, 이런 중개사와 계약하지 마세요",
