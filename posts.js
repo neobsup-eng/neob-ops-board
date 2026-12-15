@@ -1,12 +1,21 @@
 // tools/ops_board_posts.py 가 블로그·스레드·클립을 다시 씀. 유튜브·인스타·틱톡은 크롬으로 확인한 값을 손으로 고침
 BOARD.posts = {
- "updated": "2026-12-15 09:49",
+ "updated": "2026-12-15 17:01",
  "checked": {
   "yt": "2026-12-12 12:10",
   "ig": "2026-12-12 12:37",
   "tt": "2026-12-12 12:40"
  },
  "blog": [
+  {
+   "date": "2026-12-15 11:17",
+   "title": "공인중개사 AI 프로그램, 서울경제 TV가 소개한 부동산이지 AI 기능과 계약 서류 점검 순서",
+   "url": "https://blog.naver.com/budongsanis/224516788824",
+   "type": "글",
+   "likes": 1,
+   "comments": 1,
+   "shares": 1
+  },
   {
    "date": "2026-12-14 16:39",
    "title": "엇갈린 서울 집값 통계, 손님에게 어떻게 설명할까요?",
@@ -145,11 +154,33 @@ BOARD.posts = {
  ],
  "th": [
   {
+   "date": "2026-12-15 16:26",
+   "title": "잔금날, 돈부터 보내지 마세요!",
+   "url": "https://www.threads.com/@neob_zip/post/Dg9fTjDjmSp",
+   "type": "영상",
+   "views": 4,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-15 12:44",
+   "title": "오늘은 서울 남부 공인중개사님들 앞에서 창업 및 경영과 관련된 강의를 하는 중이야.",
+   "url": "https://www.threads.com/@neob_zip/post/Dg9F74jj_Zu",
+   "type": "여러 장",
+   "views": 17,
+   "likes": 1,
+   "replies": 2,
+   "reposts": 1,
+   "shares": 0
+  },
+  {
    "date": "2026-12-13 20:14",
    "title": "겨울에 귤 한 박스 들이면",
    "url": "https://www.threads.com/@neob_zip/post/Dg4v1P1FYWy",
    "type": "글",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -204,7 +235,7 @@ BOARD.posts = {
    "title": "전세 계약 전에 등기부등본만 보고 끝내셨나요?",
    "url": "https://www.threads.com/@neob_zip/post/DgyzDlnijcq",
    "type": "영상",
-   "views": 28,
+   "views": 29,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -248,7 +279,7 @@ BOARD.posts = {
    "title": "이사 업체는",
    "url": "https://www.threads.com/@neob_zip/post/Dgv03SGjzav",
    "type": "글",
-   "views": 11,
+   "views": 12,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -343,6 +374,18 @@ BOARD.posts = {
  ],
  "yt": [
   {
+   "date": "2026-12-15 15:56",
+   "title": "🏠잔금날, 돈부터 보내지 마세요!💸 잔금일 체크리스트·소유권이전등기 순서 #shorts",
+   "url": "https://www.youtube.com/shorts/Ij0ESbGUKB0",
+   "type": "쇼츠",
+   "status": "업로드 완료",
+   "views": 19,
+   "ctr": null,
+   "viewed": null,
+   "avg": null,
+   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+  },
+  {
    "date": "2026-12-13 19:00",
    "title": "🏡 50·60대 챗GPT 사용법, 은퇴 후 전원주택 어디가 좋을까? 🗺️ | 챗GPT 왕초보 ①",
    "url": "https://www.youtube.com/shorts/6UlrFkEJ5ks",
@@ -372,7 +415,7 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/iOj89UWuQ-4",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 470,
+   "views": 706,
    "ctr": null,
    "viewed": null,
    "avg": null,
@@ -408,7 +451,7 @@ BOARD.posts = {
    "url": "https://www.youtube.com/watch?v=gU6f94XZBA8",
    "type": "롱폼",
    "status": "업로드 완료",
-   "views": 1017,
+   "views": 1029,
    "ctr": 2.9,
    "viewed": null,
    "avg": "3:47",
@@ -453,13 +496,23 @@ BOARD.posts = {
  ],
  "clip": [
   {
+   "date": "2026-12-15 15:57",
+   "title": "잔금날, 돈부터 보내지 마세요!",
+   "url": "https://clip.naver.com/@neob_zip",
+   "type": "클립",
+   "sec": 25,
+   "views": 0,
+   "viewers": null,
+   "src": null
+  },
+  {
    "date": "2026-12-11 12:49",
    "title": "🙋‍♀️ 전세사기 예방, 전입세대확인서·확정일자 부여현황까지 확인하셨나요?",
    "url": "https://clip.naver.com/@neob_zip",
    "type": "클립",
    "sec": 41,
-   "views": 13,
-   "viewers": 2,
+   "views": 15,
+   "viewers": 5,
    "src": "통합검색 100%"
   },
   {
@@ -469,7 +522,7 @@ BOARD.posts = {
    "type": "클립",
    "sec": 26,
    "views": 25,
-   "viewers": 11,
+   "viewers": 16,
    "src": "통합검색 100%"
   },
   {
@@ -478,9 +531,9 @@ BOARD.posts = {
    "url": "https://clip.naver.com/@neob_zip",
    "type": "클립",
    "sec": 27,
-   "views": 161,
-   "viewers": 79,
-   "src": "통합검색 87% · 클립검색 8% · 기타 3% · 네이버 경제피드 2%"
+   "views": 170,
+   "viewers": 95,
+   "src": "통합검색 81% · 기타 8% · 클립검색 7% · 네이버 경제피드 3%"
   },
   {
    "date": "2026-12-08 18:41",
@@ -488,8 +541,8 @@ BOARD.posts = {
    "url": "https://clip.naver.com/@neob_zip",
    "type": "클립",
    "sec": 32,
-   "views": 61,
-   "viewers": 35,
+   "views": 63,
+   "viewers": 36,
    "src": "통합검색 97% · 클립검색 3%"
   }
  ]

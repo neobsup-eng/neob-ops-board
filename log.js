@@ -247,5 +247,45 @@ BOARD.log = [
   "rec": "12:15 녹화",
   "manual": "",
   "link": ""
+ },
+ {
+  "date": "2026-12-15",
+  "ch": "yt",
+  "what": "잔금날2 릴스 유튜브 공개 게시",
+  "rec": "16:00 녹화",
+  "manual": "",
+  "link": "https://www.youtube.com/shorts/Ij0ESbGUKB0"
+ },
+ {
+  "date": "2026-12-15",
+  "ch": "clip",
+  "what": "잔금날2 릴스 네이버 클립 게시(경제>부동산)",
+  "rec": "16:00 녹화",
+  "manual": "",
+  "link": "https://clip.naver.com/@neob_zip"
+ },
+ {
+  "date": "2026-12-15",
+  "ch": "tt",
+  "what": "잔금날2 릴스 틱톡 PC 초안 저장(설명·커버)",
+  "rec": "16:00 녹화",
+  "manual": "",
+  "link": ""
+ },
+ {
+  "date": "2026-12-15",
+  "ch": "ig",
+  "what": "잔금날2 릴스 인스타 내 계정 DM 전달(영상·썸네일·캡션)",
+  "rec": "16:00 녹화",
+  "manual": "",
+  "link": ""
+ },
+ {
+  "date": "2026-12-15",
+  "ch": "th",
+  "what": "잔금날2 릴스 스레드 게시(크롬 직접, vidIQ 확인 대기 멈춤)",
+  "rec": "16:27 녹화",
+  "manual": "",
+  "link": "https://www.threads.com/@neob_zip/post/Dg9fTjDjmSp"
  }
 ];
