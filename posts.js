@@ -1,6 +1,6 @@
 // tools/ops_board_posts.py 가 블로그·스레드·클립을 다시 씀. 유튜브·인스타·틱톡은 크롬으로 확인한 값을 손으로 고침
 BOARD.posts = {
- "updated": "2026-12-12 17:01",
+ "updated": "2026-12-15 09:49",
  "checked": {
   "yt": "2026-12-12 12:10",
   "ig": "2026-12-12 12:37",
@@ -8,20 +8,29 @@ BOARD.posts = {
  },
  "blog": [
   {
+   "date": "2026-12-14 16:39",
+   "title": "엇갈린 서울 집값 통계, 손님에게 어떻게 설명할까요?",
+   "url": "https://blog.naver.com/budongsanis/224515796870",
+   "type": "글",
+   "likes": 2,
+   "comments": 0,
+   "shares": 0
+  },
+  {
    "date": "2026-12-12 13:40",
    "title": "12월 17일 허위 매물 규제 시행, 중개사무소가 바꿀 광고 원칙",
    "url": "https://blog.naver.com/budongsanis/224513456752",
    "type": "글",
-   "likes": 0,
-   "comments": 0,
-   "shares": 0
+   "likes": 2,
+   "comments": 1,
+   "shares": 2
   },
   {
    "date": "2026-12-11 17:25",
    "title": "전세보증금 반환보증 가입했는데 계약기간 중 경매로 넘어가면 보증금 돌려받을 수 있을까?",
    "url": "https://blog.naver.com/budongsanis/224512668409",
    "type": "글",
-   "likes": 1,
+   "likes": 2,
    "comments": 0,
    "shares": 2
   },
@@ -30,7 +39,7 @@ BOARD.posts = {
    "title": "공인중개사 세금 기초, 개업 첫해 세금 달력과 사업자등록부터 부가세 신고까지",
    "url": "https://blog.naver.com/budongsanis/224512169968",
    "type": "글",
-   "likes": 1,
+   "likes": 2,
    "comments": 0,
    "shares": 1
   },
@@ -39,7 +48,7 @@ BOARD.posts = {
    "title": "다가구주택 선순위 보증금 대법원 판결, 중개사의 책임은?",
    "url": "https://blog.naver.com/budongsanis/224511239885",
    "type": "글",
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
    "shares": 0
   },
@@ -48,7 +57,7 @@ BOARD.posts = {
    "title": "공동중개 하는 법, 처음 공동중개 할 때 확인할 4가지와 중개보수 나누기",
    "url": "https://blog.naver.com/budongsanis/224511149063",
    "type": "글",
-   "likes": 1,
+   "likes": 2,
    "comments": 0,
    "shares": 0
   },
@@ -57,7 +66,7 @@ BOARD.posts = {
    "title": "[부동산이즈] 신규 가맹점 대표님 업무 매뉴얼 교육, 그 네 번째 시간 - 분쟁을 피하자!",
    "url": "https://blog.naver.com/budongsanis/224510194349",
    "type": "글",
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
    "shares": 0
   },
@@ -66,7 +75,7 @@ BOARD.posts = {
    "title": "2026 세법 개정안 국회 통과, 집 한 채 가진 사람이 알아야 할 변화 5가지 (종부세 14억. 거주 기간 공제)",
    "url": "https://blog.naver.com/budongsanis/224509651069",
    "type": "글",
-   "likes": 1,
+   "likes": 2,
    "comments": 0,
    "shares": 0
   },
@@ -75,7 +84,7 @@ BOARD.posts = {
    "title": "등기부등본 보는 법, 이 단어 보이면 전세 계약 멈추세요 (근린생활시설. 가압류. 임차권 등기)",
    "url": "https://blog.naver.com/budongsanis/224508854860",
    "type": "글",
-   "likes": 0,
+   "likes": 1,
    "comments": 1,
    "shares": 0
   }
@@ -136,11 +145,44 @@ BOARD.posts = {
  ],
  "th": [
   {
+   "date": "2026-12-13 20:14",
+   "title": "겨울에 귤 한 박스 들이면",
+   "url": "https://www.threads.com/@neob_zip/post/Dg4v1P1FYWy",
+   "type": "글",
+   "views": 4,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-13 09:04",
+   "title": "잔금 치르고 열쇠 건네는 날.",
+   "url": "https://www.threads.com/@neob_zip/post/Dg3jKE7oNDa",
+   "type": "글",
+   "views": 9,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-12 19:59",
+   "title": "토요일 저녁 일곱 시.",
+   "url": "https://www.threads.com/@neob_zip/post/Dg2JQ7cmxwx",
+   "type": "글",
+   "views": 6,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0
+  },
+  {
    "date": "2026-12-12 09:05",
    "title": "계약서 쓰는 날",
    "url": "https://www.threads.com/@neob_zip/post/Dg0-bZ4D4WN",
    "type": "글",
-   "views": 12,
+   "views": 22,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -151,7 +193,7 @@ BOARD.posts = {
    "title": "12월도 벌써 반 왔네.",
    "url": "https://www.threads.com/@neob_zip/post/Dgzn_tBEUls",
    "type": "글",
-   "views": 1,
+   "views": 3,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -162,7 +204,7 @@ BOARD.posts = {
    "title": "전세 계약 전에 등기부등본만 보고 끝내셨나요?",
    "url": "https://www.threads.com/@neob_zip/post/DgyzDlnijcq",
    "type": "영상",
-   "views": 21,
+   "views": 28,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -173,7 +215,7 @@ BOARD.posts = {
    "title": "집 보고 나와서",
    "url": "https://www.threads.com/@neob_zip/post/DgyaS7sET01",
    "type": "글",
-   "views": 5,
+   "views": 10,
    "likes": 1,
    "replies": 1,
    "reposts": 1,
@@ -184,7 +226,7 @@ BOARD.posts = {
    "title": "오늘은 일찍 자야지.",
    "url": "https://www.threads.com/@neob_zip/post/DgxEQImFonO",
    "type": "글",
-   "views": 1,
+   "views": 3,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -195,7 +237,7 @@ BOARD.posts = {
    "title": "월세 사는데 보일러가 멈췄다면, 수리비는 누가 낼까요?",
    "url": "https://www.threads.com/@neob_zip/post/DgwjCebNNsK",
    "type": "영상",
-   "views": 5,
+   "views": 7,
    "likes": 1,
    "replies": 0,
    "reposts": 1,
@@ -305,11 +347,24 @@ BOARD.posts = {
    "title": "🏡 50·60대 챗GPT 사용법, 은퇴 후 전원주택 어디가 좋을까? 🗺️ | 챗GPT 왕초보 ①",
    "url": "https://www.youtube.com/shorts/6UlrFkEJ5ks",
    "type": "쇼츠",
-   "status": "예약됨",
-   "views": null,
+   "status": "업로드 완료",
+   "views": 1091,
    "ctr": null,
    "viewed": null,
-   "avg": null
+   "avg": null,
+   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+  },
+  {
+   "date": "2026-12-12 19:00",
+   "title": "📸 50·60대 제미나이 사용법, 내 사진으로 인생 화보 만들기 👗 | 제미나이 왕초보 ②",
+   "url": "https://www.youtube.com/shorts/S3DanXRSROM",
+   "type": "쇼츠",
+   "status": "업로드 완료",
+   "views": 105,
+   "ctr": null,
+   "viewed": null,
+   "avg": null,
+   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
   },
   {
    "date": "2026-12-12 11:00",
@@ -324,23 +379,12 @@ BOARD.posts = {
    "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
   },
   {
-   "date": "2026-12-12",
-   "title": "📸 50·60대 제미나이 사용법, 내 사진으로 인생 화보 만들기 👗 | 제미나이 왕초보 ②",
-   "url": "https://www.youtube.com/shorts/S3DanXRSROM",
-   "type": "쇼츠",
-   "status": "예약됨",
-   "views": null,
-   "ctr": null,
-   "viewed": null,
-   "avg": null
-  },
-  {
    "date": "2026-12-11 19:00",
    "title": "🏔️ 50·60대 제미나이 사진 만들기, 여권 없이 스위스 여행? ✈️ | 제미나이 왕초보 ①",
    "url": "https://www.youtube.com/shorts/7iUXDfFv4kQ",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 17,
+   "views": 19,
    "ctr": null,
    "viewed": null,
    "avg": null,
@@ -352,7 +396,7 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/8xLGKZ9EmIY",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 1508,
+   "views": 1601,
    "ctr": "-",
    "viewed": 40.2,
    "avg": "0:31",
@@ -364,7 +408,7 @@ BOARD.posts = {
    "url": "https://www.youtube.com/watch?v=gU6f94XZBA8",
    "type": "롱폼",
    "status": "업로드 완료",
-   "views": 169,
+   "views": 1017,
    "ctr": 2.9,
    "viewed": null,
    "avg": "3:47",
@@ -376,7 +420,7 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/UEHF_-fG0hI",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 1127,
+   "views": 1129,
    "ctr": 0.0,
    "viewed": 17.7,
    "avg": "0:25",
@@ -400,7 +444,7 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/JD6cGqP_Rmk",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 1229,
+   "views": 1231,
    "ctr": 10.3,
    "viewed": 36.5,
    "avg": "0:24",
@@ -414,8 +458,8 @@ BOARD.posts = {
    "url": "https://clip.naver.com/@neob_zip",
    "type": "클립",
    "sec": 41,
-   "views": 1,
-   "viewers": 1,
+   "views": 13,
+   "viewers": 2,
    "src": "통합검색 100%"
   },
   {
@@ -424,8 +468,8 @@ BOARD.posts = {
    "url": "https://clip.naver.com/@neob_zip",
    "type": "클립",
    "sec": 26,
-   "views": 4,
-   "viewers": 4,
+   "views": 25,
+   "viewers": 11,
    "src": "통합검색 100%"
   },
   {
@@ -434,9 +478,9 @@ BOARD.posts = {
    "url": "https://clip.naver.com/@neob_zip",
    "type": "클립",
    "sec": 27,
-   "views": 94,
-   "viewers": 43,
-   "src": "통합검색 86% · 클립검색 14%"
+   "views": 161,
+   "viewers": 79,
+   "src": "통합검색 87% · 클립검색 8% · 기타 3% · 네이버 경제피드 2%"
   },
   {
    "date": "2026-12-08 18:41",
@@ -444,9 +488,9 @@ BOARD.posts = {
    "url": "https://clip.naver.com/@neob_zip",
    "type": "클립",
    "sec": 32,
-   "views": 58,
-   "viewers": 30,
-   "src": "통합검색 96% · 클립검색 4%"
+   "views": 61,
+   "viewers": 35,
+   "src": "통합검색 97% · 클립검색 3%"
   }
  ]
 };
