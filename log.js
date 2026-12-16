@@ -287,5 +287,53 @@ BOARD.log = [
   "rec": "16:27 녹화",
   "manual": "",
   "link": "https://www.threads.com/@neob_zip/post/Dg9fTjDjmSp"
+ },
+ {
+  "date": "2026-12-16",
+  "ch": "yt",
+  "what": "릴스 「처음 아파트 사실 때 이 순서만 기억하세요」 유튜브 쇼츠 공개 게시(vidIQ, 썸네일 포함)",
+  "rec": "12:53 녹화",
+  "manual": "",
+  "link": "https://www.youtube.com/watch?v=9IywxsKcE8M"
+ },
+ {
+  "date": "2026-12-16",
+  "ch": "th",
+  "what": "릴스 「처음 아파트 사실 때 이 순서만 기억하세요」 스레드 게시(크롬 직접, 주제 부동산, 500자 맞춘 요약본)",
+  "rec": "12:53 녹화",
+  "manual": "",
+  "link": "https://www.threads.com/@neob_zip/post/Dg_rcLAjpHb"
+ },
+ {
+  "date": "2026-12-16",
+  "ch": "clip",
+  "what": "릴스 「처음 아파트 사실 때 이 순서만 기억하세요」 네이버 클립 게시(경제>부동산, 커버 포함)",
+  "rec": "12:53 녹화",
+  "manual": "",
+  "link": "https://clip.naver.com/@neob_zip"
+ },
+ {
+  "date": "2026-12-16",
+  "ch": "tt",
+  "what": "릴스 「처음 아파트 사실 때 이 순서만 기억하세요」 틱톡 PC 초안 저장(설명·해시태그·커버, 사운드는 대표님)",
+  "rec": "12:53 녹화",
+  "manual": "",
+  "link": ""
+ },
+ {
+  "date": "2026-12-16",
+  "ch": "ig",
+  "what": "릴스 「처음 아파트 사실 때 이 순서만 기억하세요」 인스타 내 계정 DM 전달(영상+썸네일+캡션, 게시는 대표님 앱)",
+  "rec": "12:53 녹화",
+  "manual": "",
+  "link": ""
+ },
+ {
+  "date": "2026-12-16",
+  "ch": "yt",
+  "what": "클로드 2편 제목 변경(50·60대 코딩 몰라도 말로 앱 만들기 📱 | 무료 AI 클로드 사용법) + 1편 설명란 다음 편 링크·엔딩 화면(2편)·3분 카드(2편)",
+  "rec": "",
+  "manual": "",
+  "link": "https://youtu.be/qCePhH0jSyU"
  }
 ];
