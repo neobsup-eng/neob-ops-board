@@ -152,6 +152,8 @@ function drawAll(){
   const totF = CH.reduce((s,k)=>s+((last(k)||{}).f||0),0);
   const totP = CH.reduce((s,k)=>s+((last(k)||{}).p||0),0);
   const totV = CH.reduce((s,k)=>s+(viewOf(k).v||0),0), totAp = CH.some(k=>viewOf(k).txt.startsWith("약"));
+  const apNote = CH.map(k=>[k,(BOARD.posts[k]||[]).filter(p=>(p.approx||[]).includes("views")).length]).filter(x=>x[1]&&viewOf(x[0]).posts)
+    .map(([k,n])=>`${{ig:"인스타",tt:"틱톡",yt:"유튜브"}[k]||CFG[k].name} ${n}편`).join("·");
   const opened = CH.filter(k=>BOARD.channels[k].opened);
   const withData = opened.filter(k=>BOARD.daily[k].length);
   v.innerHTML = `
@@ -160,7 +162,7 @@ function drawAll(){
       ${kpi("개설한 채널", `${opened.length}<small style="font-size:15px;color:var(--mute)"> / ${CH.length}</small>`, `<div class="na">운영 중인 채널</div>`)}
       ${kpi("전체 팔로워·구독자·이웃", fmt(totF), `<div class="na">6개 채널 합계</div>`)}
       ${kpi("올린 콘텐츠", fmt(totP), `<div class="na">글·게시물·영상 합계</div>`)}
-      ${kpi("누적 조회", (totAp?"약 ":"")+fmt(totV), `<div class="na">6개 채널 합계${totAp?" (틱톡 1편은 스튜디오 반올림 값)":""}</div>`)}
+      ${kpi("누적 조회", (totAp?"약 ":"")+fmt(totV), `<div class="na">6개 채널 합계${totAp&&apNote?` (${apNote}은 반올림 값)`:""}</div>`)}
     </div>
     <div class="card" style="margin-bottom:16px"><h3>팔로워·구독자 추이 <small>채널별 선 + 합계 점선</small></h3>
       ${withData.length ? `<div class="chart"><canvas id="cAll"></canvas></div>` : `<div class="empty">채널을 개설하면 첫날(0명)부터 선이 그려집니다.</div>`}
