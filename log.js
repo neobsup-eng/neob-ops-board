@@ -335,5 +335,53 @@ BOARD.log = [
   "rec": "",
   "manual": "",
   "link": "https://youtu.be/qCePhH0jSyU"
+ },
+ {
+  "date": "2026-12-16",
+  "ch": "yt",
+  "what": "@neob_zip 클로드 쇼츠 3편 비공개 업로드+예약(① 모임공지 12/16 18:30, ② 보이스피싱 12/17 18:30, ③ 최저가 12/18 18:30), 관련 동영상=2편 롱폼·재생목록 AI 왕초보 탈출하기·AI 사용 예·태그 9~10",
+  "rec": "",
+  "manual": "",
+  "link": "https://youtube.com/shorts/eb5rvsUpeZw"
+ },
+ {
+  "date": "2026-12-17",
+  "ch": "yt",
+  "what": "유튜브 쇼츠 공개: 전세사기 당하지 않는 방법",
+  "rec": "13:43 녹화",
+  "manual": "",
+  "link": "https://www.youtube.com/watch?v=DB_RfKe-XTs"
+ },
+ {
+  "date": "2026-12-17",
+  "ch": "th",
+  "what": "스레드 게시(요약본·주제 부동산): 전세사기 당하지 않는 방법",
+  "rec": "13:43 녹화",
+  "manual": "",
+  "link": "https://www.threads.com/@neob_zip/post/DhCVqh7Dlqe"
+ },
+ {
+  "date": "2026-12-17",
+  "ch": "clip",
+  "what": "네이버 클립 게시(경제>부동산): 전세사기 당하지 않는 방법",
+  "rec": "13:43 녹화",
+  "manual": "",
+  "link": "https://clip.naver.com/@neob_zip"
+ },
+ {
+  "date": "2026-12-17",
+  "ch": "tt",
+  "what": "틱톡 PC 초안 저장(설명·커버): 전세사기 당하지 않는 방법",
+  "rec": "13:43 녹화",
+  "manual": "",
+  "link": "https://www.tiktok.com/tiktokstudio/content?tab=draft"
+ },
+ {
+  "date": "2026-12-17",
+  "ch": "ig",
+  "what": "인스타 내 계정 DM(영상·썸네일·캡션 2개): 전세사기 당하지 않는 방법",
+  "rec": "13:43 녹화",
+  "manual": "",
+  "link": "https://www.instagram.com/direct/t/18119315206902605/"
  }
 ];
