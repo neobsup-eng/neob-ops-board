@@ -1,10 +1,10 @@
 // tools/ops_board_posts.py 가 블로그·스레드·클립을 다시 씀. 유튜브·인스타·틱톡은 크롬으로 확인한 값을 손으로 고침
 BOARD.posts = {
- "updated": "2026-12-17 17:01",
+ "updated": "2026-12-17 17:09",
  "checked": {
-  "yt": "2026-12-12 12:10",
-  "ig": "2026-12-15 17:05",
-  "tt": "2026-12-15 17:05"
+  "yt": "2026-12-17 17:35",
+  "ig": "2026-12-17 17:25",
+  "tt": "2026-12-17 17:25"
  },
  "blog": [
   {
@@ -136,63 +136,115 @@ BOARD.posts = {
  ],
  "ig": [
   {
+   "date": "2026-12-17 14:19",
+   "title": "전세사기 당하지 않는 방법",
+   "url": "https://www.instagram.com/neob_zip/reel/DhCaXcFvixT/",
+   "type": "릴스",
+   "views": 326,
+   "reach": 262,
+   "avg": null,
+   "saved": 3
+  },
+  {
+   "date": "2026-12-16 12:59",
+   "title": "처음 아파트 사실 때, 이 순서만 기억하세요!",
+   "url": "https://www.instagram.com/neob_zip/reel/Dg_sTfOPlBW/",
+   "type": "릴스",
+   "views": 3072,
+   "reach": 2685,
+   "avg": null,
+   "saved": 61
+  },
+  {
    "date": "2026-12-15 16:09",
    "title": "잔금날, 돈부터 보내지 마세요!",
    "url": "https://www.instagram.com/neob_zip/reel/Dg9dSirvTLu/",
    "type": "릴스",
-   "views": 255,
-   "reach": 135,
+   "views": 27000,
+   "reach": 23000,
    "avg": null,
-   "saved": 3
+   "saved": 420,
+   "approx": [
+    "views",
+    "reach"
+   ]
   },
   {
    "date": "2026-12-11 13:59",
    "title": "이런 중개사와 계약하지 마세요! (전세사기 서류 7가지)",
    "url": "https://www.instagram.com/neob_zip/reel/Dgy7MXKPi48/",
    "type": "릴스",
-   "views": 12747,
-   "reach": 10924,
+   "views": 26000,
+   "reach": 22000,
    "avg": "11초",
-   "saved": 439
+   "saved": 889,
+   "approx": [
+    "views",
+    "reach"
+   ]
   },
   {
    "date": "2026-12-10 16:05",
    "title": "집 수리비, 모르고 내면 나만 손해! (보일러 고장)",
    "url": "https://www.instagram.com/neob_zip/reel/Dgwk7wzv2Uv/",
    "type": "릴스",
-   "views": 1161,
-   "reach": 1046,
+   "views": 1222,
+   "reach": 1096,
    "avg": "4초",
-   "saved": 6
+   "saved": 7
   },
   {
    "date": "2026-12-09 15:58",
    "title": "대출 금리 1% 차이, 600만원 손해!",
    "url": "https://www.instagram.com/neob_zip/reel/Dgt_QfKgOWO/",
    "type": "릴스",
-   "views": 16919,
-   "reach": 14183,
+   "views": 17000,
+   "reach": 14000,
    "avg": "10초",
-   "saved": 21
+   "saved": 23,
+   "approx": [
+    "views",
+    "reach"
+   ]
   },
   {
    "date": "2026-12-08 19:00",
    "title": "중개사가 괜찮다고 해도, 등기부에 이 단어 있으면 계약금 보내면 안 됩니다",
    "url": "https://www.instagram.com/neob_zip/reel/DgrvUUuvWn6/",
    "type": "릴스",
-   "views": 6952,
-   "reach": 6196,
+   "views": 8210,
+   "reach": 7264,
    "avg": "7초",
-   "saved": 201
+   "saved": 236
   }
  ],
  "ig2": [
+  {
+   "date": "2026-12-17 10:03",
+   "title": "올해 공인중개사 합격하셨다면, 이건 놓치면 아쉬워요",
+   "url": "https://www.instagram.com/bdseasy.com_official/reel/DhB8_T3zerQ/",
+   "type": "릴스",
+   "views": 1,
+   "reach": null,
+   "avg": null,
+   "saved": null
+  },
+  {
+   "date": "2026-12-16 11:58",
+   "title": "중개사님, 프로그램 몇 개나 쓰고 계세요?",
+   "url": "https://www.instagram.com/bdseasy.com_official/reel/Dg_lU18zc3I/",
+   "type": "릴스",
+   "views": 0,
+   "reach": null,
+   "avg": null,
+   "saved": null
+  },
   {
    "date": "2026-12-15 14:07",
    "title": "중개사님, 공적장부 발급하다가 계약 준비 시간 다 쓰고 계신가요?",
    "url": "https://www.instagram.com/bdseasy.com_official/reel/Dg9PapbTobt/",
    "type": "릴스",
-   "views": null,
+   "views": 24,
    "reach": null,
    "avg": null,
    "saved": null
@@ -202,7 +254,7 @@ BOARD.posts = {
    "title": "중개사님, 계약서 한 줄 때문에 과태료·행정처분까지 갈 수 있어요",
    "url": "https://www.instagram.com/bdseasy.com_official/reel/Dg1R2ZiO_S1/",
    "type": "릴스",
-   "views": null,
+   "views": 5,
    "reach": null,
    "avg": null,
    "saved": null
@@ -214,7 +266,7 @@ BOARD.posts = {
    "title": "전세사기 당하지 않는 방법",
    "url": "https://www.threads.com/@neob_zip/post/DhCVqh7Dlqe",
    "type": "영상",
-   "views": 156,
+   "views": 157,
    "likes": 0,
    "replies": 0,
    "reposts": 1,
@@ -443,27 +495,51 @@ BOARD.posts = {
  ],
  "tt": [
   {
+   "date": "2026-12-17 14:13",
+   "title": "전세사기 당하지 않는 방법",
+   "url": "https://www.tiktok.com/@neob_zip/video/7720136641343409409",
+   "type": "영상",
+   "views": 32,
+   "likes": 0,
+   "comments": 0,
+   "shares": 1,
+   "avg": "4.2초",
+   "full": 8.1
+  },
+  {
+   "date": "2026-12-16 12:55",
+   "title": "처음 아파트 사실 때, 이 순서만 기억하세요!",
+   "url": "https://www.tiktok.com/@neob_zip/video/7719745581052316934",
+   "type": "영상",
+   "views": 192,
+   "likes": 4,
+   "comments": 0,
+   "shares": 3,
+   "avg": "6.3초",
+   "full": 8.3
+  },
+  {
    "date": "2026-12-15 16:04",
    "title": "잔금날, 돈부터 보내지 마세요!",
    "url": "https://www.tiktok.com/@neob_zip/video/7719423003649445172",
    "type": "영상",
-   "views": 12,
-   "likes": 0,
+   "views": 125,
+   "likes": 1,
    "comments": 0,
-   "shares": 0,
-   "avg": "4.0초",
-   "full": 0.0
+   "shares": 1,
+   "avg": "7.2초",
+   "full": 10.1
   },
   {
    "date": "2026-12-11 13:56",
    "title": "전세사기 예방, 이런 중개사와 계약하지 마세요",
    "url": "https://www.tiktok.com/@neob_zip/video/7717905663334075700",
    "type": "영상",
-   "views": 369,
-   "likes": 2,
-   "comments": 0,
-   "shares": 2,
-   "avg": "11.1초",
+   "views": 601,
+   "likes": 3,
+   "comments": 1,
+   "shares": 4,
+   "avg": "12.3초",
    "full": 4.5
   },
   {
@@ -471,39 +547,39 @@ BOARD.posts = {
    "title": "월세 보일러 고장, 집주인이 고칠까 세입자가 고칠까?",
    "url": "https://www.tiktok.com/@neob_zip/video/7717566532741631250",
    "type": "영상",
-   "views": 107,
+   "views": 131,
    "likes": 1,
    "comments": 0,
-   "shares": 2,
-   "avg": "3.4초",
-   "full": 2.0
+   "shares": 3,
+   "avg": "4.4초",
+   "full": 3.7
   },
   {
    "date": "2026-12-09 15:54",
    "title": "서울 아파트를 사려면 내돈 얼마 있어야 할까?",
    "url": "https://www.tiktok.com/@neob_zip/video/7717194021453466881",
    "type": "영상",
-   "views": 23000,
+   "views": 29000,
    "approx": [
     "views"
    ],
-   "likes": 58,
+   "likes": 71,
    "comments": 4,
-   "shares": 5,
-   "avg": "10.0초",
-   "full": 10.9
+   "shares": 12,
+   "avg": "9.8초",
+   "full": 10.6
   },
   {
    "date": "2026-12-08 18:59",
    "title": "중개사가 괜찮다고 해도, 등기부에 이 단어 있으면 계약금 보내면 안 됩니다",
    "url": "https://www.tiktok.com/@neob_zip/video/7716870586655313172",
    "type": "영상",
-   "views": 1323,
-   "likes": 35,
+   "views": 1996,
+   "likes": 39,
    "comments": 0,
-   "shares": 30,
-   "avg": "14.2초",
-   "full": 9.2
+   "shares": 33,
+   "avg": "13.1초",
+   "full": 8.3
   }
  ],
  "yt": [
@@ -513,7 +589,7 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/DB_RfKe-XTs",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 652,
+   "views": 673,
    "ctr": null,
    "viewed": null,
    "avg": null,
@@ -538,10 +614,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 956,
-   "ctr": null,
-   "viewed": null,
-   "avg": null,
-   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+   "ctr": 0.0,
+   "viewed": 29.6,
+   "avg": "0:21",
+   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
   },
   {
    "date": "2026-12-15 18:30",
@@ -550,10 +626,10 @@ BOARD.posts = {
    "type": "롱폼",
    "status": "업로드 완료",
    "views": 4,
-   "ctr": null,
+   "ctr": 0.0,
    "viewed": null,
-   "avg": null,
-   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+   "avg": "0:12",
+   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
   },
   {
    "date": "2026-12-15 15:56",
@@ -562,10 +638,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 1168,
-   "ctr": null,
-   "viewed": null,
-   "avg": null,
-   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+   "ctr": 9.4,
+   "viewed": 39.6,
+   "avg": "0:21",
+   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
   },
   {
    "date": "2026-12-13 19:00",
@@ -574,10 +650,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 1126,
-   "ctr": null,
-   "viewed": null,
-   "avg": null,
-   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+   "ctr": 0.0,
+   "viewed": 12.9,
+   "avg": "0:21",
+   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
   },
   {
    "date": "2026-12-12 19:00",
@@ -586,10 +662,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 117,
-   "ctr": null,
-   "viewed": null,
-   "avg": null,
-   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+   "ctr": 2.5,
+   "viewed": 21.0,
+   "avg": "0:10",
+   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
   },
   {
    "date": "2026-12-12 11:00",
@@ -598,10 +674,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 706,
-   "ctr": null,
-   "viewed": null,
-   "avg": null,
-   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+   "ctr": 4.2,
+   "viewed": 20.4,
+   "avg": "0:10",
+   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
   },
   {
    "date": "2026-12-11 19:00",
@@ -610,10 +686,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 20,
-   "ctr": null,
-   "viewed": null,
-   "avg": null,
-   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+   "ctr": 0.0,
+   "viewed": 20.0,
+   "avg": "0:10",
+   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
   },
   {
    "date": "2026-12-11 12:47",
@@ -622,10 +698,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 1600,
-   "ctr": "-",
-   "viewed": 40.2,
-   "avg": "0:31",
-   "note": "스튜디오 고급 모드 12/10까지 집계 (12/12 확인)"
+   "ctr": 0.0,
+   "viewed": 48.5,
+   "avg": "0:30",
+   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
   },
   {
    "date": "2026-12-10 19:30",
@@ -634,10 +710,10 @@ BOARD.posts = {
    "type": "롱폼",
    "status": "업로드 완료",
    "views": 1206,
-   "ctr": 2.9,
+   "ctr": 5.3,
    "viewed": null,
    "avg": "3:47",
-   "note": "스튜디오 고급 모드 12/10까지 집계 (12/12 확인)"
+   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
   },
   {
    "date": "2026-12-10 15:49",
@@ -646,10 +722,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 1134,
-   "ctr": 0.0,
-   "viewed": 17.7,
-   "avg": "0:25",
-   "note": "스튜디오 고급 모드 12/10까지 집계 (12/12 확인)"
+   "ctr": 3.5,
+   "viewed": 18.9,
+   "avg": "0:24",
+   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
   },
   {
    "date": "2026-12-09 15:44",
@@ -658,10 +734,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 199,
-   "ctr": 10.0,
-   "viewed": 9.3,
+   "ctr": 14.3,
+   "viewed": 10.1,
    "avg": "0:20",
-   "note": "스튜디오 고급 모드 12/10까지 집계 (12/12 확인)"
+   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
   },
   {
    "date": "2026-12-08 18:46",
@@ -670,10 +746,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 1232,
-   "ctr": 10.3,
-   "viewed": 36.5,
+   "ctr": 4.8,
+   "viewed": 36.9,
    "avg": "0:24",
-   "note": "스튜디오 고급 모드 12/10까지 집계 (12/12 확인)"
+   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
   }
  ],
  "clip": [
