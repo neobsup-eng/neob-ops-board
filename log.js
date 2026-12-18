@@ -383,5 +383,21 @@ BOARD.log = [
   "rec": "13:43 녹화",
   "manual": "",
   "link": "https://www.instagram.com/direct/t/18119315206902605/"
+ },
+ {
+  "date": "2026-12-18",
+  "ch": "yt",
+  "what": "클로드 롱폼(AI 왕초보 탈출 2편) 조회수 12회 → 제목·설명·태그·썸네일에서 50·60대 빼고 교체",
+  "rec": "15:01 녹화",
+  "manual": "",
+  "link": "https://youtu.be/qCePhH0jSyU"
+ },
+ {
+  "date": "2026-12-18",
+  "ch": "all",
+  "what": "부동산 어플 5개 릴스 5채널 게시(유튜브·스레드·클립 공개, 틱톡 초안, 인스타 DM)",
+  "rec": "15:53 녹화",
+  "manual": "",
+  "link": "https://www.youtube.com/watch?v=85H76ruoPvo"
  }
 ];
