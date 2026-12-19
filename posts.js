@@ -1,11 +1,12 @@
 // tools/ops_board_posts.py 가 블로그·스레드·클립을 다시 씀. 유튜브·인스타·틱톡은 크롬으로 확인한 값을 손으로 고침
 BOARD.posts = {
- "updated": "2026-12-19 17:35",
+ "updated": "2026-12-19 17:49",
  "checked": {
   "yt": "2026-12-17 17:08",
   "ig": "2026-12-17 17:06",
   "tt": "2026-12-17 17:07",
-  "ig2": "2026-12-19 17:37"
+  "ig_views": "2026-12-19 17:49",
+  "ig2_views": "2026-12-19 17:49"
  },
  "blog": [
   {
@@ -159,7 +160,7 @@ BOARD.posts = {
    "title": "임장 전 반드시 확인할 부동산 어플 5가지",
    "url": "https://www.instagram.com/neob_zip/reel/DhFKr3XvTiE/",
    "type": "릴스",
-   "views": 1442,
+   "views": 1443,
    "reach": 1351,
    "avg": null,
    "saved": 17
@@ -169,7 +170,7 @@ BOARD.posts = {
    "title": "전세사기 당하지 않는 방법",
    "url": "https://www.instagram.com/neob_zip/reel/DhCaXcFvixT/",
    "type": "릴스",
-   "views": 326,
+   "views": 1328,
    "reach": 262,
    "avg": null,
    "saved": 3
@@ -179,7 +180,7 @@ BOARD.posts = {
    "title": "처음 아파트 사실 때, 이 순서만 기억하세요!",
    "url": "https://www.instagram.com/neob_zip/reel/Dg_sTfOPlBW/",
    "type": "릴스",
-   "views": 3072,
+   "views": 3122,
    "reach": 2685,
    "avg": null,
    "saved": 61
@@ -189,13 +190,13 @@ BOARD.posts = {
    "title": "잔금날, 돈부터 보내지 마세요!",
    "url": "https://www.instagram.com/neob_zip/reel/Dg9dSirvTLu/",
    "type": "릴스",
-   "views": 27000,
+   "views": 29000,
    "reach": 23000,
    "avg": null,
    "saved": 420,
    "approx": [
-    "views",
-    "reach"
+    "reach",
+    "views"
    ]
   },
   {
@@ -203,13 +204,13 @@ BOARD.posts = {
    "title": "이런 중개사와 계약하지 마세요! (전세사기 서류 7가지)",
    "url": "https://www.instagram.com/neob_zip/reel/Dgy7MXKPi48/",
    "type": "릴스",
-   "views": 26000,
+   "views": 30000,
    "reach": 22000,
    "avg": "11초",
    "saved": 889,
    "approx": [
-    "views",
-    "reach"
+    "reach",
+    "views"
    ]
   },
   {
@@ -217,7 +218,7 @@ BOARD.posts = {
    "title": "집 수리비, 모르고 내면 나만 손해! (보일러 고장)",
    "url": "https://www.instagram.com/neob_zip/reel/Dgwk7wzv2Uv/",
    "type": "릴스",
-   "views": 1222,
+   "views": 1233,
    "reach": 1096,
    "avg": "4초",
    "saved": 7
@@ -241,7 +242,7 @@ BOARD.posts = {
    "title": "중개사가 괜찮다고 해도, 등기부에 이 단어 있으면 계약금 보내면 안 됩니다",
    "url": "https://www.instagram.com/neob_zip/reel/DgrvUUuvWn6/",
    "type": "릴스",
-   "views": 8210,
+   "views": 8258,
    "reach": 7264,
    "avg": "7초",
    "saved": 236
@@ -253,7 +254,7 @@ BOARD.posts = {
    "title": "아직도 엑셀로 DM 작업하시나요?",
    "url": "https://www.instagram.com/bdseasy.com_official/reel/DhEoyWBOMtR/",
    "type": "릴스",
-   "views": 2,
+   "views": 3,
    "reach": null,
    "avg": null,
    "saved": null
@@ -263,7 +264,7 @@ BOARD.posts = {
    "title": "계약서 쓰기 전, 이 3가지 안 보면 위험해요",
    "url": "https://www.instagram.com/bdseasy.com_official/reel/DhC5_ETPvaz/",
    "type": "릴스",
-   "views": 111,
+   "views": 113,
    "reach": null,
    "avg": null,
    "saved": null
@@ -315,7 +316,7 @@ BOARD.posts = {
    "title": "집 계약할 때",
    "url": "https://www.threads.com/@neob_zip/post/DhG76ylEaN5",
    "type": "글",
-   "views": 140,
+   "views": 142,
    "likes": 0,
    "replies": 2,
    "reposts": 0,
@@ -918,7 +919,7 @@ BOARD.posts = {
    "url": "https://www.youtube.com/watch?v=gU6f94XZBA8",
    "type": "롱폼",
    "status": "업로드 완료",
-   "views": 1741,
+   "views": 1779,
    "ctr": 5.3,
    "viewed": null,
    "avg": "3:47",
@@ -968,7 +969,7 @@ BOARD.posts = {
    "url": "https://clip.naver.com/@neob_zip",
    "type": "클립",
    "sec": 51,
-   "views": 11,
+   "views": 12,
    "viewers": 3,
    "src": "통합검색 100%"
   },
