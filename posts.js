@@ -1,12 +1,12 @@
 // tools/ops_board_posts.py 가 블로그·스레드·클립을 다시 씀. 유튜브·인스타·틱톡은 크롬으로 확인한 값을 손으로 고침
 BOARD.posts = {
- "updated": "2026-12-19 17:49",
+ "updated": "2026-12-19 18:21",
  "checked": {
-  "yt": "2026-12-17 17:08",
+  "yt": "2026-12-19 18:21",
   "ig": "2026-12-17 17:06",
   "tt": "2026-12-17 17:07",
-  "ig_views": "2026-12-19 17:49",
-  "ig2_views": "2026-12-19 17:49"
+  "ig_views": "2026-12-19 18:21",
+  "ig2_views": "2026-12-19 18:21"
  },
  "blog": [
   {
@@ -170,7 +170,7 @@ BOARD.posts = {
    "title": "전세사기 당하지 않는 방법",
    "url": "https://www.instagram.com/neob_zip/reel/DhCaXcFvixT/",
    "type": "릴스",
-   "views": 1328,
+   "views": 1329,
    "reach": 262,
    "avg": null,
    "saved": 3
@@ -242,7 +242,7 @@ BOARD.posts = {
    "title": "중개사가 괜찮다고 해도, 등기부에 이 단어 있으면 계약금 보내면 안 됩니다",
    "url": "https://www.instagram.com/neob_zip/reel/DgrvUUuvWn6/",
    "type": "릴스",
-   "views": 8258,
+   "views": 8260,
    "reach": 7264,
    "avg": "7초",
    "saved": 236
@@ -316,7 +316,7 @@ BOARD.posts = {
    "title": "집 계약할 때",
    "url": "https://www.threads.com/@neob_zip/post/DhG76ylEaN5",
    "type": "글",
-   "views": 142,
+   "views": 150,
    "likes": 0,
    "replies": 2,
    "reposts": 0,
@@ -338,7 +338,7 @@ BOARD.posts = {
    "title": "임장 전 반드시 확인할 부동산 어플 5가지",
    "url": "https://www.threads.com/@neob_zip/post/DhFJffTDpDv",
    "type": "영상",
-   "views": 1513,
+   "views": 1517,
    "likes": 0,
    "replies": 0,
    "reposts": 1,
@@ -349,7 +349,7 @@ BOARD.posts = {
    "title": "집을 두 군데까지 좁히고 나면",
    "url": "https://www.threads.com/@neob_zip/post/DhEXbDTmkE3",
    "type": "글",
-   "views": 23,
+   "views": 24,
    "likes": 0,
    "replies": 2,
    "reposts": 0,
@@ -718,9 +718,9 @@ BOARD.posts = {
    "status": "업로드 완료",
    "views": 60,
    "ctr": null,
-   "viewed": null,
-   "avg": null,
-   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+   "viewed": 32.8,
+   "avg": "0:14",
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-19",
@@ -741,9 +741,9 @@ BOARD.posts = {
    "status": "업로드 완료",
    "views": 349,
    "ctr": null,
-   "viewed": null,
-   "avg": null,
-   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+   "viewed": 17.8,
+   "avg": "0:10",
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-18 18:30",
@@ -752,10 +752,10 @@ BOARD.posts = {
    "type": "롱폼",
    "status": "업로드 완료",
    "views": 4,
-   "ctr": null,
+   "ctr": 12.5,
    "viewed": null,
-   "avg": null,
-   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+   "avg": "2:07",
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-18 15:43",
@@ -764,10 +764,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 271,
-   "ctr": null,
-   "viewed": null,
-   "avg": null,
-   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+   "ctr": 0.0,
+   "viewed": 22.5,
+   "avg": "0:26",
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-17 18:30",
@@ -776,10 +776,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 70,
-   "ctr": null,
-   "viewed": null,
-   "avg": null,
-   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+   "ctr": 0.0,
+   "viewed": 13.3,
+   "avg": "0:07",
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-17 18:30",
@@ -788,10 +788,10 @@ BOARD.posts = {
    "type": "롱폼",
    "status": "업로드 완료",
    "views": 78,
-   "ctr": null,
+   "ctr": 7.6,
    "viewed": null,
-   "avg": null,
-   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+   "avg": "1:22",
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-17 13:38",
@@ -800,10 +800,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 1006,
-   "ctr": null,
-   "viewed": null,
-   "avg": null,
-   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+   "ctr": 0.0,
+   "viewed": 27.3,
+   "avg": "0:20",
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-16 18:30",
@@ -812,10 +812,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 155,
-   "ctr": null,
-   "viewed": null,
-   "avg": null,
-   "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+   "ctr": 0.0,
+   "viewed": 13.0,
+   "avg": "0:08",
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-16 12:48",
@@ -824,10 +824,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 1111,
-   "ctr": 0.0,
-   "viewed": 29.6,
-   "avg": "0:21",
-   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
+   "ctr": 4.8,
+   "viewed": 34.4,
+   "avg": "0:22",
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-15 18:30",
@@ -836,10 +836,10 @@ BOARD.posts = {
    "type": "롱폼",
    "status": "업로드 완료",
    "views": 14,
-   "ctr": 0.0,
+   "ctr": 5.6,
    "viewed": null,
-   "avg": "0:12",
-   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
+   "avg": "0:19",
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-15 15:56",
@@ -848,10 +848,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 1248,
-   "ctr": 9.4,
-   "viewed": 39.6,
+   "ctr": 7.5,
+   "viewed": 40.1,
    "avg": "0:21",
-   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-13 19:00",
@@ -863,7 +863,7 @@ BOARD.posts = {
    "ctr": 0.0,
    "viewed": 12.9,
    "avg": "0:21",
-   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-12 19:00",
@@ -872,10 +872,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 121,
-   "ctr": 2.5,
-   "viewed": 21.0,
+   "ctr": 3.9,
+   "viewed": 24.0,
    "avg": "0:10",
-   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-12 11:00",
@@ -884,10 +884,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 706,
-   "ctr": 4.2,
+   "ctr": 5.0,
    "viewed": 20.4,
    "avg": "0:10",
-   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-11 19:00",
@@ -899,7 +899,7 @@ BOARD.posts = {
    "ctr": 0.0,
    "viewed": 20.0,
    "avg": "0:10",
-   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-11 12:47",
@@ -911,7 +911,7 @@ BOARD.posts = {
    "ctr": 0.0,
    "viewed": 48.5,
    "avg": "0:30",
-   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-10 19:30",
@@ -920,10 +920,10 @@ BOARD.posts = {
    "type": "롱폼",
    "status": "업로드 완료",
    "views": 1779,
-   "ctr": 5.3,
+   "ctr": 5.7,
    "viewed": null,
-   "avg": "3:47",
-   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
+   "avg": "3:58",
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-10 15:49",
@@ -932,10 +932,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 1136,
-   "ctr": 3.5,
-   "viewed": 18.9,
+   "ctr": 7.7,
+   "viewed": 19.0,
    "avg": "0:24",
-   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-09 15:44",
@@ -944,10 +944,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 199,
-   "ctr": 14.3,
-   "viewed": 10.1,
+   "ctr": 13.3,
+   "viewed": 10.0,
    "avg": "0:20",
-   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
+   "note": "스튜디오 12/19 18:21 자동 확인"
   },
   {
    "date": "2026-12-08 18:46",
@@ -956,10 +956,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 1232,
-   "ctr": 4.8,
+   "ctr": 4.6,
    "viewed": 36.9,
    "avg": "0:24",
-   "note": "스튜디오 고급 모드 12/15까지 집계 (12/17 확인)"
+   "note": "스튜디오 12/19 18:21 자동 확인"
   }
  ],
  "clip": [
