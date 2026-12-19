@@ -1,10 +1,11 @@
 // tools/ops_board_posts.py 가 블로그·스레드·클립을 다시 씀. 유튜브·인스타·틱톡은 크롬으로 확인한 값을 손으로 고침
 BOARD.posts = {
- "updated": "2026-12-19 17:01",
+ "updated": "2026-12-19 17:35",
  "checked": {
   "yt": "2026-12-17 17:08",
   "ig": "2026-12-17 17:06",
-  "tt": "2026-12-17 17:07"
+  "tt": "2026-12-17 17:07",
+  "ig2": "2026-12-19 17:37"
  },
  "blog": [
   {
@@ -154,6 +155,16 @@ BOARD.posts = {
  ],
  "ig": [
   {
+   "date": "2026-12-18 16:00",
+   "title": "임장 전 반드시 확인할 부동산 어플 5가지",
+   "url": "https://www.instagram.com/neob_zip/reel/DhFKr3XvTiE/",
+   "type": "릴스",
+   "views": 1442,
+   "reach": 1351,
+   "avg": null,
+   "saved": 17
+  },
+  {
    "date": "2026-12-17 14:19",
    "title": "전세사기 당하지 않는 방법",
    "url": "https://www.instagram.com/neob_zip/reel/DhCaXcFvixT/",
@@ -238,11 +249,31 @@ BOARD.posts = {
  ],
  "ig2": [
   {
+   "date": "2026-12-18 11:04",
+   "title": "아직도 엑셀로 DM 작업하시나요?",
+   "url": "https://www.instagram.com/bdseasy.com_official/reel/DhEoyWBOMtR/",
+   "type": "릴스",
+   "views": 2,
+   "reach": null,
+   "avg": null,
+   "saved": null
+  },
+  {
+   "date": "2026-12-17 18:56",
+   "title": "계약서 쓰기 전, 이 3가지 안 보면 위험해요",
+   "url": "https://www.instagram.com/bdseasy.com_official/reel/DhC5_ETPvaz/",
+   "type": "릴스",
+   "views": 111,
+   "reach": null,
+   "avg": null,
+   "saved": null
+  },
+  {
    "date": "2026-12-17 10:03",
    "title": "올해 공인중개사 합격하셨다면, 이건 놓치면 아쉬워요",
    "url": "https://www.instagram.com/bdseasy.com_official/reel/DhB8_T3zerQ/",
    "type": "릴스",
-   "views": 1,
+   "views": 7,
    "reach": null,
    "avg": null,
    "saved": null
@@ -252,7 +283,7 @@ BOARD.posts = {
    "title": "중개사님, 프로그램 몇 개나 쓰고 계세요?",
    "url": "https://www.instagram.com/bdseasy.com_official/reel/Dg_lU18zc3I/",
    "type": "릴스",
-   "views": 0,
+   "views": 3,
    "reach": null,
    "avg": null,
    "saved": null
@@ -262,7 +293,7 @@ BOARD.posts = {
    "title": "중개사님, 공적장부 발급하다가 계약 준비 시간 다 쓰고 계신가요?",
    "url": "https://www.instagram.com/bdseasy.com_official/reel/Dg9PapbTobt/",
    "type": "릴스",
-   "views": 24,
+   "views": 25,
    "reach": null,
    "avg": null,
    "saved": null
@@ -284,9 +315,9 @@ BOARD.posts = {
    "title": "집 계약할 때",
    "url": "https://www.threads.com/@neob_zip/post/DhG76ylEaN5",
    "type": "글",
-   "views": 138,
+   "views": 140,
    "likes": 0,
-   "replies": 1,
+   "replies": 2,
    "reposts": 0,
    "shares": 0
   },
@@ -295,7 +326,7 @@ BOARD.posts = {
    "title": "내 휴대폰 알람 목록.",
    "url": "https://www.threads.com/@neob_zip/post/DhFjujgIEc0",
    "type": "글",
-   "views": 23,
+   "views": 24,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -306,7 +337,7 @@ BOARD.posts = {
    "title": "임장 전 반드시 확인할 부동산 어플 5가지",
    "url": "https://www.threads.com/@neob_zip/post/DhFJffTDpDv",
    "type": "영상",
-   "views": 1512,
+   "views": 1513,
    "likes": 0,
    "replies": 0,
    "reposts": 1,
@@ -657,16 +688,49 @@ BOARD.posts = {
  ],
  "yt": [
   {
+   "date": "2026-12-21",
+   "title": "메타뮤즈 사용법 | 항공권 20만 원 아래로 떨어지면 알려 주는 AI 비서 ✈️ (AI 비서 완전정복)",
+   "url": "https://www.youtube.com/shorts/T7pg8D1ARvA",
+   "type": "쇼츠",
+   "status": "예약됨",
+   "views": null,
+   "ctr": null,
+   "viewed": null,
+   "avg": null
+  },
+  {
+   "date": "2026-12-20",
+   "title": "피클AI 사용법 | 메일함 뒤져서 새는 구독료 찾아 주는 AI 비서 💸 (AI 비서 완전정복)",
+   "url": "https://www.youtube.com/shorts/U5L_nq4iyaM",
+   "type": "쇼츠",
+   "status": "예약됨",
+   "views": null,
+   "ctr": null,
+   "viewed": null,
+   "avg": null
+  },
+  {
    "date": "2026-12-19 12:00",
    "title": "피클AI 사용법 | 병원 ARS 대기, AI가 대신 전화 겁니다 📞 (AI 비서 완전정복)",
    "url": "https://www.youtube.com/shorts/0IdAjd5xjLw",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 52,
+   "views": 60,
    "ctr": null,
    "viewed": null,
    "avg": null,
    "note": "스튜디오 미집계(공개 이틀 뒤 집계)"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "메타뮤즈 사용법 | 숙소 비교 시켰더니 PDF·카드뉴스까지 뚝딱 🏨 (AI 비서 완전정복)",
+   "url": "https://www.youtube.com/shorts/MvQC_z3Sni8",
+   "type": "쇼츠",
+   "status": "예약됨",
+   "views": null,
+   "ctr": null,
+   "viewed": null,
+   "avg": null
   },
   {
    "date": "2026-12-18 18:30",
@@ -854,7 +918,7 @@ BOARD.posts = {
    "url": "https://www.youtube.com/watch?v=gU6f94XZBA8",
    "type": "롱폼",
    "status": "업로드 완료",
-   "views": 1779,
+   "views": 1741,
    "ctr": 5.3,
    "viewed": null,
    "avg": "3:47",
