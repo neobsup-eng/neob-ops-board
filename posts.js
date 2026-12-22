@@ -1,14 +1,14 @@
 // tools/ops_board_posts.py 가 매일 17시 다시 씀(블로그·스레드·클립·유튜브·인스타·틱톡). 인스타 평균 시청 시간만 폰 앱 값을 손으로
 BOARD.posts = {
- "updated": "2026-12-22 17:04",
+ "updated": "2026-12-22 17:42",
  "checked": {
-  "yt": "2026-12-22 17:02",
-  "ig": "2026-12-22 17:03",
+  "yt": "2026-12-22 17:40",
+  "ig": "2026-12-22 17:41",
   "tt": "2026-12-22 16:21",
-  "ig_views": "2026-12-22 17:03",
-  "ig2_views": "2026-12-22 17:03",
-  "tt_views": "2026-12-22 17:04",
-  "ig2": "2026-12-22 17:03"
+  "ig_views": "2026-12-22 17:41",
+  "ig2_views": "2026-12-22 17:41",
+  "tt_views": "2026-12-22 17:42",
+  "ig2": "2026-12-22 17:41"
  },
  "blog": [
   {
@@ -189,9 +189,9 @@ BOARD.posts = {
    "title": "만약, 중개사가 ISTJ라면? 👀",
    "url": "https://www.instagram.com/neob_zip/reel/DhPaFBbPpGo/",
    "type": "릴스",
-   "views": 98,
-   "reach": 79,
-   "avg": "4.9초",
+   "views": 121,
+   "reach": 103,
+   "avg": "4.6초",
    "saved": 0
   },
   {
@@ -199,8 +199,8 @@ BOARD.posts = {
    "title": "아파트 이름으로 입지가 보인다?",
    "url": "https://www.instagram.com/neob_zip/reel/DhMxPIGv6eM/",
    "type": "릴스",
-   "views": 845,
-   "reach": 756,
+   "views": 846,
+   "reach": 757,
    "avg": "5.6초",
    "saved": 1
   },
@@ -229,8 +229,8 @@ BOARD.posts = {
    "title": "처음 아파트 사실 때, 이 순서만 기억하세요!",
    "url": "https://www.instagram.com/neob_zip/reel/Dg_sTfOPlBW/",
    "type": "릴스",
-   "views": 3188,
-   "reach": 2667,
+   "views": 3190,
+   "reach": 2674,
    "avg": "5.9초",
    "saved": 68
   },
@@ -239,7 +239,7 @@ BOARD.posts = {
    "title": "잔금날, 돈부터 보내지 마세요!",
    "url": "https://www.instagram.com/neob_zip/reel/Dg9dSirvTLu/",
    "type": "릴스",
-   "views": 32794,
+   "views": 32805,
    "reach": 27833,
    "avg": "7.8초",
    "saved": 538
@@ -249,8 +249,8 @@ BOARD.posts = {
    "title": "이런 중개사와 계약하지 마세요! (전세사기 서류 7가지)",
    "url": "https://www.instagram.com/neob_zip/reel/Dgy7MXKPi48/",
    "type": "릴스",
-   "views": 39406,
-   "reach": 34077,
+   "views": 39439,
+   "reach": 34115,
    "avg": "12.7초",
    "saved": 1342
   },
@@ -270,7 +270,7 @@ BOARD.posts = {
    "url": "https://www.instagram.com/neob_zip/reel/Dgt_QfKgOWO/",
    "type": "릴스",
    "views": 17235,
-   "reach": 14460,
+   "reach": 14461,
    "avg": "10.3초",
    "saved": 22
   },
@@ -373,7 +373,7 @@ BOARD.posts = {
    "title": "만약, 중개사가 ISTJ라면? 👀",
    "url": "https://www.threads.com/@neob_zip/post/DhPZIeTjkEr",
    "type": "영상",
-   "views": 11,
+   "views": 15,
    "likes": 0,
    "replies": 0,
    "reposts": 1,
@@ -384,7 +384,7 @@ BOARD.posts = {
    "title": "집 보러 다니는 손님은",
    "url": "https://www.threads.com/@neob_zip/post/DhOrIOtjGJs",
    "type": "글",
-   "views": 30,
+   "views": 31,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -395,7 +395,7 @@ BOARD.posts = {
    "title": "아침에 사무실 문 열 시간이면",
    "url": "https://www.threads.com/@neob_zip/post/DhNTJzlEffB",
    "type": "글",
-   "views": 12,
+   "views": 13,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -406,7 +406,7 @@ BOARD.posts = {
    "title": "아파트 이름으로 입지가 보인다?",
    "url": "https://www.threads.com/@neob_zip/post/DhMvhkcDvKy",
    "type": "영상",
-   "views": 34,
+   "views": 35,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -857,7 +857,7 @@ BOARD.posts = {
    "ctr": null,
    "viewed": 100.0,
    "avg": "0:09",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-22",
@@ -878,9 +878,9 @@ BOARD.posts = {
    "status": "업로드 완료",
    "views": 66,
    "ctr": null,
-   "viewed": 59.0,
-   "avg": "0:16",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "viewed": 59.7,
+   "avg": "0:15",
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-21 14:36",
@@ -892,7 +892,7 @@ BOARD.posts = {
    "ctr": 0.0,
    "viewed": 16.4,
    "avg": "0:16",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-20 18:30",
@@ -904,7 +904,7 @@ BOARD.posts = {
    "ctr": 0.0,
    "viewed": 60.0,
    "avg": "0:20",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-19 18:30",
@@ -916,7 +916,7 @@ BOARD.posts = {
    "ctr": 1.1,
    "viewed": 72.7,
    "avg": "0:12",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-19 12:00",
@@ -928,7 +928,7 @@ BOARD.posts = {
    "ctr": 2.9,
    "viewed": 31.6,
    "avg": "0:18",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-18 18:30",
@@ -940,7 +940,7 @@ BOARD.posts = {
    "ctr": 5.7,
    "viewed": 18.5,
    "avg": "0:10",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-18 18:30",
@@ -952,7 +952,7 @@ BOARD.posts = {
    "ctr": 7.1,
    "viewed": null,
    "avg": "2:07",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-18 15:43",
@@ -964,7 +964,7 @@ BOARD.posts = {
    "ctr": 2.9,
    "viewed": 23.0,
    "avg": "0:22",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-17 18:30",
@@ -976,7 +976,7 @@ BOARD.posts = {
    "ctr": 11.1,
    "viewed": 13.5,
    "avg": "0:07",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-17 18:30",
@@ -988,7 +988,7 @@ BOARD.posts = {
    "ctr": 4.8,
    "viewed": null,
    "avg": "1:29",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-17 13:38",
@@ -1000,7 +1000,7 @@ BOARD.posts = {
    "ctr": 3.7,
    "viewed": 27.4,
    "avg": "0:20",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-16 18:30",
@@ -1012,7 +1012,7 @@ BOARD.posts = {
    "ctr": 3.1,
    "viewed": 13.5,
    "avg": "0:09",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-16 12:48",
@@ -1024,7 +1024,7 @@ BOARD.posts = {
    "ctr": 3.2,
    "viewed": 35.1,
    "avg": "0:22",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-15 18:30",
@@ -1036,7 +1036,7 @@ BOARD.posts = {
    "ctr": 4.3,
    "viewed": null,
    "avg": "2:44",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-15 15:56",
@@ -1048,7 +1048,7 @@ BOARD.posts = {
    "ctr": 5.1,
    "viewed": 40.3,
    "avg": "0:21",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-13 19:00",
@@ -1060,7 +1060,7 @@ BOARD.posts = {
    "ctr": 0.0,
    "viewed": 12.9,
    "avg": "0:21",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-12 19:00",
@@ -1072,7 +1072,7 @@ BOARD.posts = {
    "ctr": 3.7,
    "viewed": 24.3,
    "avg": "0:10",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-12 11:00",
@@ -1084,7 +1084,7 @@ BOARD.posts = {
    "ctr": 4.7,
    "viewed": 20.4,
    "avg": "0:10",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-11 19:00",
@@ -1096,7 +1096,7 @@ BOARD.posts = {
    "ctr": 0.0,
    "viewed": 20.0,
    "avg": "0:10",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-11 12:47",
@@ -1108,7 +1108,7 @@ BOARD.posts = {
    "ctr": 0.0,
    "viewed": 48.5,
    "avg": "0:30",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-10 19:30",
@@ -1116,11 +1116,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/watch?v=gU6f94XZBA8",
    "type": "롱폼",
    "status": "업로드 완료",
-   "views": 2694,
+   "views": 2733,
    "ctr": 5.5,
    "viewed": null,
    "avg": "4:05",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-10 15:49",
@@ -1132,7 +1132,7 @@ BOARD.posts = {
    "ctr": 8.5,
    "viewed": 19.0,
    "avg": "0:24",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-09 15:44",
@@ -1144,7 +1144,7 @@ BOARD.posts = {
    "ctr": 11.8,
    "viewed": 10.0,
    "avg": "0:20",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   },
   {
    "date": "2026-12-08 18:46",
@@ -1156,7 +1156,7 @@ BOARD.posts = {
    "ctr": 5.6,
    "viewed": 37.0,
    "avg": "0:24",
-   "note": "스튜디오 12/22 17:02 자동 확인"
+   "note": "스튜디오 12/22 17:40 자동 확인"
   }
  ],
  "clip": [
@@ -1236,7 +1236,7 @@ BOARD.posts = {
    "url": "https://clip.naver.com/@neob_zip",
    "type": "클립",
    "sec": 26,
-   "views": 51,
+   "views": 52,
    "viewers": 41,
    "src": "통합검색 100%"
   },
