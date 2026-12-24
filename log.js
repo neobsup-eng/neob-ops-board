@@ -479,5 +479,45 @@ BOARD.log = [
   "rec": "15:20 녹화",
   "manual": "",
   "link": ""
+ },
+ {
+  "date": "2026-12-24",
+  "ch": "clip",
+  "what": "청약 릴스 네이버 클립 공개 게시(경제>부동산)",
+  "rec": "14:18 녹화",
+  "manual": "05_올리기",
+  "link": "https://clip.naver.com/@neob_zip"
+ },
+ {
+  "date": "2026-12-24",
+  "ch": "yt",
+  "what": "청약 릴스 유튜브 쇼츠 공개 게시(vidIQ, 썸네일)",
+  "rec": "14:20 녹화",
+  "manual": "05_올리기",
+  "link": "https://www.youtube.com/watch?v=ngPUNw0YWFw"
+ },
+ {
+  "date": "2026-12-24",
+  "ch": "th",
+  "what": "청약 릴스 스레드 크롬 직접 게시(주제 부동산)",
+  "rec": "14:21 녹화",
+  "manual": "05_올리기",
+  "link": "https://www.threads.com/@neob_zip/post/DhUcJUJjibd"
+ },
+ {
+  "date": "2026-12-24",
+  "ch": "tt",
+  "what": "청약 릴스 틱톡 PC 초안 저장(커버 썸네일, 음악은 대표님)",
+  "rec": "14:23 녹화",
+  "manual": "05_올리기",
+  "link": ""
+ },
+ {
+  "date": "2026-12-24",
+  "ch": "ig",
+  "what": "청약 릴스 인스타 내 계정 DM(영상+썸네일+캡션)",
+  "rec": "14:25 녹화",
+  "manual": "05_올리기",
+  "link": ""
  }
 ];
