@@ -1,14 +1,14 @@
 // tools/ops_board_posts.py 가 매일 17시 다시 씀(블로그·스레드·클립·유튜브·인스타·틱톡). 인스타 평균 시청 시간만 폰 앱 값을 손으로
 BOARD.posts = {
- "updated": "2026-12-26 10:04",
+ "updated": "2026-12-26 10:13",
  "checked": {
-  "yt": "2026-12-26 10:03",
-  "ig": "2026-12-26 10:03",
+  "yt": "2026-12-26 10:11",
+  "ig": "2026-12-26 10:12",
   "tt": "2026-12-24 16:22",
-  "ig_views": "2026-12-26 10:03",
-  "ig2_views": "2026-12-26 10:03",
-  "tt_views": "2026-12-26 10:04",
-  "ig2": "2026-12-26 10:03"
+  "ig_views": "2026-12-26 10:12",
+  "ig2_views": "2026-12-26 10:12",
+  "tt_views": "2026-12-26 10:13",
+  "ig2": "2026-12-26 10:12"
  },
  "blog": [
   {
@@ -295,7 +295,7 @@ BOARD.posts = {
    "title": "잔금날, 돈부터 보내지 마세요!",
    "url": "https://www.instagram.com/neob_zip/reel/Dg9dSirvTLu/",
    "type": "릴스",
-   "views": 34221,
+   "views": 34222,
    "reach": 28861,
    "avg": "7.9초",
    "saved": 563
@@ -305,10 +305,10 @@ BOARD.posts = {
    "title": "이런 중개사와 계약하지 마세요! (전세사기 서류 7가지)",
    "url": "https://www.instagram.com/neob_zip/reel/Dgy7MXKPi48/",
    "type": "릴스",
-   "views": 45606,
-   "reach": 39316,
+   "views": 45625,
+   "reach": 39326,
    "avg": "13.2초",
-   "saved": 1572
+   "saved": 1573
   },
   {
    "date": "2026-12-10 16:05",
@@ -449,7 +449,7 @@ BOARD.posts = {
    "title": "겨울마다 장갑 한 짝을 잃어버려.",
    "url": "https://www.threads.com/@neob_zip/post/DhXliYonDSB",
    "type": "글",
-   "views": 6,
+   "views": 9,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -1058,15 +1058,16 @@ BOARD.posts = {
    "avg": null
   },
   {
-   "date": "2026-12-25",
+   "date": "2026-12-25 18:30",
    "title": "AI비서 피클 vs 메타뮤즈 2라운드 | AI가 식당에 직접 전화를 걸 수 있을까? 📞 (AI 비서 완전정복)",
    "url": "https://www.youtube.com/shorts/FjC9MYhVCL4",
    "type": "쇼츠",
-   "status": "예약됨",
-   "views": null,
+   "status": "업로드 완료",
+   "views": 225,
    "ctr": null,
-   "viewed": null,
-   "avg": null
+   "viewed": 29.5,
+   "avg": "0:25",
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-24 18:30",
@@ -1074,11 +1075,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/2SLYCd7dUPU",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 0,
+   "views": 4,
    "ctr": 0.0,
    "viewed": 50.0,
    "avg": "0:37",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-24 14:21",
@@ -1086,11 +1087,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/ngPUNw0YWFw",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 509,
+   "views": 3019,
    "ctr": 0.0,
    "viewed": 51.0,
    "avg": "0:28",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-23 15:14",
@@ -1098,11 +1099,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/RSHgP_Gv3YA",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 755,
+   "views": 1022,
    "ctr": 5.9,
    "viewed": 35.8,
    "avg": "0:35",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-22 18:30",
@@ -1110,11 +1111,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/watch?v=Uxvwy_MH7HY",
    "type": "롱폼",
    "status": "업로드 완료",
-   "views": 24,
+   "views": 81,
    "ctr": 2.3,
    "viewed": null,
    "avg": "1:42",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-22 15:12",
@@ -1126,7 +1127,7 @@ BOARD.posts = {
    "ctr": 4.6,
    "viewed": 60.0,
    "avg": "0:11",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-21 18:30",
@@ -1134,11 +1135,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/T7pg8D1ARvA",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 115,
+   "views": 116,
    "ctr": 3.0,
    "viewed": 46.9,
    "avg": "0:16",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-21 14:36",
@@ -1150,7 +1151,7 @@ BOARD.posts = {
    "ctr": 1.8,
    "viewed": 17.3,
    "avg": "0:16",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-20 18:30",
@@ -1162,7 +1163,7 @@ BOARD.posts = {
    "ctr": 2.5,
    "viewed": 59.3,
    "avg": "0:19",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-19 18:30",
@@ -1170,11 +1171,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/MvQC_z3Sni8",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 25,
+   "views": 27,
    "ctr": 2.0,
    "viewed": 71.4,
    "avg": "0:12",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-19 12:00",
@@ -1182,11 +1183,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/0IdAjd5xjLw",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 178,
+   "views": 187,
    "ctr": 3.4,
    "viewed": 34.3,
    "avg": "0:18",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-18 18:30",
@@ -1194,11 +1195,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/dYcUWb8jxIM",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 365,
+   "views": 366,
    "ctr": 4.9,
    "viewed": 18.7,
    "avg": "0:10",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-18 18:30",
@@ -1206,11 +1207,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/watch?v=4fzCK9btn-E",
    "type": "롱폼",
    "status": "업로드 완료",
-   "views": 16,
+   "views": 26,
    "ctr": 5.3,
    "viewed": null,
    "avg": "1:50",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-18 15:43",
@@ -1218,11 +1219,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/85H76ruoPvo",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 280,
+   "views": 282,
    "ctr": 1.9,
    "viewed": 23.5,
    "avg": "0:22",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-17 18:30",
@@ -1234,7 +1235,7 @@ BOARD.posts = {
    "ctr": 3.3,
    "viewed": 13.5,
    "avg": "0:07",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-17 18:30",
@@ -1242,11 +1243,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/watch?v=C0JCCQxykn0",
    "type": "롱폼",
    "status": "업로드 완료",
-   "views": 190,
+   "views": 236,
    "ctr": 3.8,
    "viewed": null,
    "avg": "2:25",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-17 13:38",
@@ -1258,7 +1259,7 @@ BOARD.posts = {
    "ctr": 2.3,
    "viewed": 27.4,
    "avg": "0:20",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-16 18:30",
@@ -1270,7 +1271,7 @@ BOARD.posts = {
    "ctr": 1.8,
    "viewed": 13.5,
    "avg": "0:09",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-16 12:48",
@@ -1282,7 +1283,7 @@ BOARD.posts = {
    "ctr": 3.3,
    "viewed": 35.2,
    "avg": "0:22",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-15 18:30",
@@ -1290,11 +1291,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/watch?v=qCePhH0jSyU",
    "type": "롱폼",
    "status": "업로드 완료",
-   "views": 36,
+   "views": 43,
    "ctr": 3.0,
    "viewed": null,
    "avg": "3:51",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-15 15:56",
@@ -1306,7 +1307,7 @@ BOARD.posts = {
    "ctr": 5.5,
    "viewed": 40.3,
    "avg": "0:21",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-13 19:00",
@@ -1318,7 +1319,7 @@ BOARD.posts = {
    "ctr": 0.0,
    "viewed": 12.9,
    "avg": "0:21",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-12 19:00",
@@ -1326,11 +1327,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/S3DanXRSROM",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 127,
+   "views": 128,
    "ctr": 3.2,
    "viewed": 24.1,
    "avg": "0:09",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-12 11:00",
@@ -1342,7 +1343,7 @@ BOARD.posts = {
    "ctr": 4.0,
    "viewed": 20.4,
    "avg": "0:10",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-11 19:00",
@@ -1354,7 +1355,7 @@ BOARD.posts = {
    "ctr": 0.0,
    "viewed": 20.0,
    "avg": "0:10",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-11 12:47",
@@ -1366,7 +1367,7 @@ BOARD.posts = {
    "ctr": 0.0,
    "viewed": 48.5,
    "avg": "0:30",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-10 19:30",
@@ -1374,11 +1375,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/watch?v=gU6f94XZBA8",
    "type": "롱폼",
    "status": "업로드 완료",
-   "views": 10389,
+   "views": 18523,
    "ctr": 5.3,
    "viewed": null,
    "avg": "4:26",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-10 15:49",
@@ -1386,11 +1387,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/UEHF_-fG0hI",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 1142,
+   "views": 1144,
    "ctr": 6.6,
    "viewed": 19.1,
    "avg": "0:24",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-09 15:44",
@@ -1402,7 +1403,7 @@ BOARD.posts = {
    "ctr": 9.1,
    "viewed": 10.0,
    "avg": "0:20",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   },
   {
    "date": "2026-12-08 18:46",
@@ -1414,7 +1415,7 @@ BOARD.posts = {
    "ctr": 5.1,
    "viewed": 37.0,
    "avg": "0:24",
-   "note": "스튜디오 12/26 10:03 자동 확인"
+   "note": "스튜디오 12/26 10:11 자동 확인"
   }
  ],
  "clip": [
