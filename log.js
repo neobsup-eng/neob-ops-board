@@ -519,5 +519,45 @@ BOARD.log = [
   "rec": "14:25 녹화",
   "manual": "05_올리기",
   "link": ""
+ },
+ {
+  "date": "2026-12-28",
+  "ch": "th",
+  "what": "집보기 릴스 스레드 게시(@neob_zip)",
+  "rec": "10:29 녹화",
+  "manual": "",
+  "link": "https://www.threads.com/@neob_zip/post/DheUaTmjisk"
+ },
+ {
+  "date": "2026-12-28",
+  "ch": "tt",
+  "what": "집보기 릴스 틱톡 PC 초안 저장(커버·설명 포함)",
+  "rec": "10:29 녹화",
+  "manual": "",
+  "link": ""
+ },
+ {
+  "date": "2026-12-28",
+  "ch": "ig",
+  "what": "집보기 릴스 인스타 내 계정 대화방 전달(영상·썸네일·캡션)",
+  "rec": "10:29 녹화",
+  "manual": "",
+  "link": ""
+ },
+ {
+  "date": "2026-12-28",
+  "ch": "yt",
+  "what": "집보기 릴스 유튜브 예약분을 지금 공개로 변경(@neob_zip)",
+  "rec": "10:47 녹화",
+  "manual": "",
+  "link": "https://www.youtube.com/shorts/zcRx5HVJpyU"
+ },
+ {
+  "date": "2026-12-28",
+  "ch": "clip",
+  "what": "집보기 릴스 네이버 클립 예약분을 지금 공개로 변경",
+  "rec": "10:47 녹화",
+  "manual": "",
+  "link": ""
  }
 ];
