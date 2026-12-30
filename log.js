@@ -559,5 +559,45 @@ BOARD.log = [
   "rec": "10:47 녹화",
   "manual": "",
   "link": ""
+ },
+ {
+  "date": "2026-12-30",
+  "ch": "yt",
+  "what": "집 살 때 현금거래 릴스 유튜브 공개",
+  "rec": "16:12 녹화",
+  "manual": "",
+  "link": "https://www.youtube.com/watch?v=lhxz4esZlm8"
+ },
+ {
+  "date": "2026-12-30",
+  "ch": "th",
+  "what": "집 살 때 현금거래 릴스 스레드 게시",
+  "rec": "16:12 녹화",
+  "manual": "",
+  "link": "https://www.threads.com/@neob_zip/post/DhkFFEhDmrx"
+ },
+ {
+  "date": "2026-12-30",
+  "ch": "clip",
+  "what": "집 살 때 현금거래 릴스 네이버 클립 공개",
+  "rec": "16:12 녹화",
+  "manual": "",
+  "link": ""
+ },
+ {
+  "date": "2026-12-30",
+  "ch": "tt",
+  "what": "집 살 때 현금거래 릴스 틱톡 PC 초안 저장",
+  "rec": "16:12 녹화",
+  "manual": "",
+  "link": ""
+ },
+ {
+  "date": "2026-12-30",
+  "ch": "ig",
+  "what": "집 살 때 현금거래 릴스 인스타 내 계정 대화방 전달",
+  "rec": "16:12 녹화",
+  "manual": "",
+  "link": ""
  }
 ];

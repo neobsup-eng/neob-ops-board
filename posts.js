@@ -1,16 +1,25 @@
 // tools/ops_board_posts.py 가 매일 17시 다시 씀(블로그·스레드·클립·유튜브·인스타·틱톡). 인스타 평균 시청 시간만 폰 앱 값을 손으로
 BOARD.posts = {
- "updated": "2026-12-30 09:59",
+ "updated": "2026-12-30 17:09",
  "checked": {
-  "yt": "2026-12-30 09:57",
-  "ig": "2026-12-30 09:57",
-  "tt": "2026-12-29 16:23",
-  "ig_views": "2026-12-30 09:57",
-  "ig2_views": "2026-12-30 09:58",
-  "tt_views": "2026-12-30 09:59",
-  "ig2": "2026-12-30 09:58"
+  "yt": "2026-12-30 17:07",
+  "ig": "2026-12-30 17:07",
+  "tt": "2026-12-30 16:22",
+  "ig_views": "2026-12-30 17:07",
+  "ig2_views": "2026-12-30 17:07",
+  "tt_views": "2026-12-30 17:09",
+  "ig2": "2026-12-30 17:07"
  },
  "blog": [
+  {
+   "date": "2026-12-30 10:46",
+   "title": "상가임대차보호법, 10년 갱신과 5% 인상은 어떻게 적용되나요?",
+   "url": "https://blog.naver.com/budongsanis/224536399358",
+   "type": "글",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0
+  },
   {
    "date": "2026-12-29 10:51",
    "title": "공인중개사 사무소, 집이나 가족 건물에서도 열 수 있나요?",
@@ -239,22 +248,32 @@ BOARD.posts = {
  ],
  "ig": [
   {
+   "date": "2026-12-30 16:26",
+   "title": "이제 집 살 때 사실상 현금거래 불가능🚫",
+   "url": "https://www.instagram.com/neob_zip/reel/DhkHFE_vr3T/",
+   "type": "릴스",
+   "views": 157,
+   "reach": 18,
+   "avg": "7.5초",
+   "saved": 0
+  },
+  {
    "date": "2026-12-29 12:50",
    "title": "전세대출 전면금지 D-3🚫",
    "url": "https://www.instagram.com/neob_zip/reel/DhhJYIfP9rm/",
    "type": "릴스",
-   "views": 58075,
-   "reach": 47880,
-   "avg": "8.0초",
-   "saved": 75
+   "views": 61829,
+   "reach": 50145,
+   "avg": "8.2초",
+   "saved": 85
   },
   {
    "date": "2026-12-28 10:47",
    "title": "집 잘못 고르기 싫다면, 이 순서대로 보세요!",
    "url": "https://www.instagram.com/neob_zip/reel/DheWpvbvBCk/",
    "type": "릴스",
-   "views": 2757,
-   "reach": 2391,
+   "views": 2763,
+   "reach": 2398,
    "avg": "9.2초",
    "saved": 38
   },
@@ -263,8 +282,8 @@ BOARD.posts = {
    "title": "내년부터 청약이 완전히 막힙니다!",
    "url": "https://www.instagram.com/neob_zip/reel/DhUd-ykP7r_/",
    "type": "릴스",
-   "views": 2745,
-   "reach": 2373,
+   "views": 2761,
+   "reach": 2389,
    "avg": "5.2초",
    "saved": 8
   },
@@ -273,19 +292,19 @@ BOARD.posts = {
    "title": "이런 아파트 사요? 안사요?",
    "url": "https://www.instagram.com/neob_zip/reel/DhSAwR9v-6S/",
    "type": "릴스",
-   "views": 1439,
-   "reach": 1157,
+   "views": 1444,
+   "reach": 1159,
    "avg": "9.5초",
-   "saved": 3
+   "saved": 4
   },
   {
    "date": "2026-12-22 15:27",
    "title": "만약, 중개사가 ISTJ라면? 👀",
    "url": "https://www.instagram.com/neob_zip/reel/DhPaFBbPpGo/",
    "type": "릴스",
-   "views": 341,
-   "reach": 244,
-   "avg": "9.9초",
+   "views": 349,
+   "reach": 250,
+   "avg": "9.8초",
    "saved": 0
   },
   {
@@ -293,7 +312,7 @@ BOARD.posts = {
    "title": "아파트 이름으로 입지가 보인다?",
    "url": "https://www.instagram.com/neob_zip/reel/DhMxPIGv6eM/",
    "type": "릴스",
-   "views": 906,
+   "views": 910,
    "reach": 817,
    "avg": "5.6초",
    "saved": 1
@@ -303,8 +322,8 @@ BOARD.posts = {
    "title": "임장 전 반드시 확인할 부동산 어플 5가지",
    "url": "https://www.instagram.com/neob_zip/reel/DhFKr3XvTiE/",
    "type": "릴스",
-   "views": 1528,
-   "reach": 1392,
+   "views": 1534,
+   "reach": 1396,
    "avg": "6.0초",
    "saved": 19
   },
@@ -313,8 +332,8 @@ BOARD.posts = {
    "title": "전세사기 당하지 않는 방법",
    "url": "https://www.instagram.com/neob_zip/reel/DhCaXcFvixT/",
    "type": "릴스",
-   "views": 1427,
-   "reach": 1299,
+   "views": 1434,
+   "reach": 1301,
    "avg": "6.2초",
    "saved": 24
   },
@@ -323,7 +342,7 @@ BOARD.posts = {
    "title": "처음 아파트 사실 때, 이 순서만 기억하세요!",
    "url": "https://www.instagram.com/neob_zip/reel/Dg_sTfOPlBW/",
    "type": "릴스",
-   "views": 3264,
+   "views": 3269,
    "reach": 2715,
    "avg": "5.9초",
    "saved": 69
@@ -333,8 +352,8 @@ BOARD.posts = {
    "title": "잔금날, 돈부터 보내지 마세요!",
    "url": "https://www.instagram.com/neob_zip/reel/Dg9dSirvTLu/",
    "type": "릴스",
-   "views": 35082,
-   "reach": 29394,
+   "views": 35111,
+   "reach": 29403,
    "avg": "8.0초",
    "saved": 584
   },
@@ -343,10 +362,10 @@ BOARD.posts = {
    "title": "이런 중개사와 계약하지 마세요! (전세사기 서류 7가지)",
    "url": "https://www.instagram.com/neob_zip/reel/Dgy7MXKPi48/",
    "type": "릴스",
-   "views": 52664,
-   "reach": 45289,
+   "views": 53026,
+   "reach": 45590,
    "avg": "13.4초",
-   "saved": 1865
+   "saved": 1878
   },
   {
    "date": "2026-12-10 16:05",
@@ -373,7 +392,7 @@ BOARD.posts = {
    "title": "중개사가 괜찮다고 해도, 등기부에 이 단어 있으면 계약금 보내면 안 됩니다",
    "url": "https://www.instagram.com/neob_zip/reel/DgrvUUuvWn6/",
    "type": "릴스",
-   "views": 8396,
+   "views": 8399,
    "reach": 7432,
    "avg": "8.0초",
    "saved": 236
@@ -381,13 +400,23 @@ BOARD.posts = {
  ],
  "ig2": [
   {
+   "date": "2026-12-30 16:09",
+   "title": "광고 문구 하나 때문에 삭제당하고, 표시의무 빠뜨려 과태료 걱정해 보셨죠? 😱",
+   "url": "https://www.instagram.com/bdseasy.com_official/reel/DhkFTHKvBcD/",
+   "type": "릴스",
+   "views": 4,
+   "reach": 4,
+   "avg": "8.4초",
+   "saved": 0
+  },
+  {
    "date": "2026-12-29 15:36",
    "title": "네이버부동산 바뀌고 매물 찾기 힘들어지셨죠? 😮",
    "url": "https://www.instagram.com/bdseasy.com_official/reel/Dhhcp9vOVs6/",
    "type": "릴스",
-   "views": 16,
-   "reach": 11,
-   "avg": "7.4초",
+   "views": 18,
+   "reach": 13,
+   "avg": "6.5초",
    "saved": 0
   },
   {
@@ -503,12 +532,34 @@ BOARD.posts = {
  ],
  "th": [
   {
+   "date": "2026-12-30 16:09",
+   "title": "이제 집 살 때 사실상 현금거래 불가능",
+   "url": "https://www.threads.com/@neob_zip/post/DhkFFEhDmrx",
+   "type": "영상",
+   "views": 241,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-30 11:18",
+   "title": "이사하고 나서 제일 황당했던 거",
+   "url": "https://www.threads.com/@neob_zip/post/Dhjj_pcDXT3",
+   "type": "글",
+   "views": 27,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "shares": 0
+  },
+  {
    "date": "2026-12-29 12:37",
    "title": "전세대출 전면금지 D-3",
    "url": "https://www.threads.com/@neob_zip/post/DhhIHeeDhHk",
    "type": "영상",
-   "views": 2317,
-   "likes": 0,
+   "views": 2373,
+   "likes": 1,
    "replies": 2,
    "reposts": 0,
    "shares": 1
@@ -518,9 +569,9 @@ BOARD.posts = {
    "title": "올해가 사흘 남은 12월 28일,",
    "url": "https://www.threads.com/@neob_zip/post/DhhCiRFj90x",
    "type": "사진",
-   "views": 829,
-   "likes": 1,
-   "replies": 7,
+   "views": 899,
+   "likes": 29,
+   "replies": 15,
    "reposts": 0,
    "shares": 0
   },
@@ -529,8 +580,8 @@ BOARD.posts = {
    "title": "죄송한데… 이거 다 읽어 봐도 돼요?",
    "url": "https://www.threads.com/@neob_zip/post/DhgtHCWEVnK",
    "type": "글",
-   "views": 539,
-   "likes": 1,
+   "views": 550,
+   "likes": 9,
    "replies": 1,
    "reposts": 0,
    "shares": 0
@@ -540,7 +591,7 @@ BOARD.posts = {
    "title": "쉬고 나온 월요일 아침.",
    "url": "https://www.threads.com/@neob_zip/post/DhfU3EvlSnh",
    "type": "글",
-   "views": 37,
+   "views": 39,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -551,8 +602,8 @@ BOARD.posts = {
    "title": "집 잘못 고르기 싫다면, 이 순서대로 보세요!",
    "url": "https://www.threads.com/@neob_zip/post/DheUaTmjisk",
    "type": "영상",
-   "views": 290,
-   "likes": 0,
+   "views": 292,
+   "likes": 1,
    "replies": 0,
    "reposts": 1,
    "shares": 0
@@ -562,8 +613,8 @@ BOARD.posts = {
    "title": "솔직히 말해 봐.",
    "url": "https://www.threads.com/@neob_zip/post/DheHd8AI3z2",
    "type": "글",
-   "views": 38,
-   "likes": 0,
+   "views": 40,
+   "likes": 2,
    "replies": 0,
    "reposts": 0,
    "shares": 0
@@ -573,7 +624,7 @@ BOARD.posts = {
    "title": "겨울마다 장갑 한 짝을 잃어버려.",
    "url": "https://www.threads.com/@neob_zip/post/DhXliYonDSB",
    "type": "글",
-   "views": 25,
+   "views": 27,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -584,8 +635,8 @@ BOARD.posts = {
    "title": "역까지 5분인데 해가 잘 안 드는 집.",
    "url": "https://www.threads.com/@neob_zip/post/DhWZsAEmHxD",
    "type": "글",
-   "views": 31,
-   "likes": 0,
+   "views": 33,
+   "likes": 1,
    "replies": 1,
    "reposts": 0,
    "shares": 0
@@ -595,7 +646,7 @@ BOARD.posts = {
    "title": "크리스마스 이브 퇴근길엔",
    "url": "https://www.threads.com/@neob_zip/post/DhVBpeykbze",
    "type": "글",
-   "views": 18,
+   "views": 20,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -606,8 +657,8 @@ BOARD.posts = {
    "title": "내년부터 청약이 완전히 막힙니다!",
    "url": "https://www.threads.com/@neob_zip/post/DhUcJUJjibd",
    "type": "영상",
-   "views": 54,
-   "likes": 0,
+   "views": 56,
+   "likes": 1,
    "replies": 0,
    "reposts": 0,
    "shares": 0
@@ -617,8 +668,8 @@ BOARD.posts = {
    "title": "괜찮은 집 올려 두면",
    "url": "https://www.threads.com/@neob_zip/post/DhT09P6EcjV",
    "type": "글",
-   "views": 38,
-   "likes": 0,
+   "views": 40,
+   "likes": 1,
    "replies": 0,
    "reposts": 0,
    "shares": 0
@@ -628,7 +679,7 @@ BOARD.posts = {
    "title": "12월 들어서",
    "url": "https://www.threads.com/@neob_zip/post/DhScW1mFnCt",
    "type": "글",
-   "views": 13,
+   "views": 15,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -639,7 +690,7 @@ BOARD.posts = {
    "title": "이런 아파트 사요? 안사요?",
    "url": "https://www.threads.com/@neob_zip/post/DhR9zUFDsZY",
    "type": "영상",
-   "views": 80,
+   "views": 83,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -650,8 +701,8 @@ BOARD.posts = {
    "title": "사무실 앞으로 오세요.",
    "url": "https://www.threads.com/@neob_zip/post/DhRP9EojXar",
    "type": "글",
-   "views": 30,
-   "likes": 0,
+   "views": 33,
+   "likes": 2,
    "replies": 0,
    "reposts": 0,
    "shares": 0
@@ -661,7 +712,7 @@ BOARD.posts = {
    "title": "자주 가는 가게가 생기면",
    "url": "https://www.threads.com/@neob_zip/post/DhP3af_GyaY",
    "type": "글",
-   "views": 13,
+   "views": 16,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -672,8 +723,8 @@ BOARD.posts = {
    "title": "만약, 중개사가 ISTJ라면? 👀",
    "url": "https://www.threads.com/@neob_zip/post/DhPZIeTjkEr",
    "type": "영상",
-   "views": 34,
-   "likes": 0,
+   "views": 36,
+   "likes": 1,
    "replies": 0,
    "reposts": 1,
    "shares": 0
@@ -683,7 +734,7 @@ BOARD.posts = {
    "title": "집 보러 다니는 손님은",
    "url": "https://www.threads.com/@neob_zip/post/DhOrIOtjGJs",
    "type": "글",
-   "views": 37,
+   "views": 39,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -694,7 +745,7 @@ BOARD.posts = {
    "title": "아침에 사무실 문 열 시간이면",
    "url": "https://www.threads.com/@neob_zip/post/DhNTJzlEffB",
    "type": "글",
-   "views": 17,
+   "views": 19,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -705,7 +756,7 @@ BOARD.posts = {
    "title": "아파트 이름으로 입지가 보인다?",
    "url": "https://www.threads.com/@neob_zip/post/DhMvhkcDvKy",
    "type": "영상",
-   "views": 41,
+   "views": 43,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -716,8 +767,8 @@ BOARD.posts = {
    "title": "사장님이면 여기 사시겠어요?",
    "url": "https://www.threads.com/@neob_zip/post/DhMGyTKiagX",
    "type": "글",
-   "views": 112,
-   "likes": 0,
+   "views": 114,
+   "likes": 3,
    "replies": 2,
    "reposts": 1,
    "shares": 0
@@ -727,8 +778,8 @@ BOARD.posts = {
    "title": "올해 사 놓고",
    "url": "https://www.threads.com/@neob_zip/post/DhIHQLZFmxq",
    "type": "글",
-   "views": 34,
-   "likes": 0,
+   "views": 35,
+   "likes": 1,
    "replies": 4,
    "reposts": 0,
    "shares": 0
@@ -739,7 +790,7 @@ BOARD.posts = {
    "url": "https://www.threads.com/@neob_zip/post/DhG76ylEaN5",
    "type": "글",
    "views": 195,
-   "likes": 0,
+   "likes": 3,
    "replies": 4,
    "reposts": 0,
    "shares": 0
@@ -750,7 +801,7 @@ BOARD.posts = {
    "url": "https://www.threads.com/@neob_zip/post/DhFjujgIEc0",
    "type": "글",
    "views": 33,
-   "likes": 0,
+   "likes": 1,
    "replies": 0,
    "reposts": 0,
    "shares": 0
@@ -761,7 +812,7 @@ BOARD.posts = {
    "url": "https://www.threads.com/@neob_zip/post/DhFJffTDpDv",
    "type": "영상",
    "views": 1543,
-   "likes": 0,
+   "likes": 6,
    "replies": 0,
    "reposts": 1,
    "shares": 15
@@ -772,7 +823,7 @@ BOARD.posts = {
    "url": "https://www.threads.com/@neob_zip/post/DhEXbDTmkE3",
    "type": "글",
    "views": 31,
-   "likes": 0,
+   "likes": 2,
    "replies": 2,
    "reposts": 0,
    "shares": 0
@@ -783,7 +834,7 @@ BOARD.posts = {
    "url": "https://www.threads.com/@neob_zip/post/DhC-7ZcG4Ef",
    "type": "글",
    "views": 33,
-   "likes": 0,
+   "likes": 1,
    "replies": 2,
    "reposts": 0,
    "shares": 0
@@ -794,7 +845,7 @@ BOARD.posts = {
    "url": "https://www.threads.com/@neob_zip/post/DhCVqh7Dlqe",
    "type": "영상",
    "views": 222,
-   "likes": 0,
+   "likes": 1,
    "replies": 0,
    "reposts": 1,
    "shares": 1
@@ -805,7 +856,7 @@ BOARD.posts = {
    "url": "https://www.threads.com/@neob_zip/post/DhBy0WuIKCV",
    "type": "글",
    "views": 173,
-   "likes": 0,
+   "likes": 3,
    "replies": 0,
    "reposts": 0,
    "shares": 0
@@ -816,7 +867,7 @@ BOARD.posts = {
    "url": "https://www.threads.com/@neob_zip/post/DhAa06nIBZZ",
    "type": "글",
    "views": 29,
-   "likes": 0,
+   "likes": 1,
    "replies": 1,
    "reposts": 0,
    "shares": 0
@@ -827,7 +878,7 @@ BOARD.posts = {
    "url": "https://www.threads.com/@neob_zip/post/DhAQe2umXWf",
    "type": "여러 장",
    "views": 104,
-   "likes": 0,
+   "likes": 2,
    "replies": 0,
    "reposts": 0,
    "shares": 0
@@ -838,7 +889,7 @@ BOARD.posts = {
    "url": "https://www.threads.com/@neob_zip/post/Dg_rcLAjpHb",
    "type": "영상",
    "views": 193,
-   "likes": 0,
+   "likes": 1,
    "replies": 0,
    "reposts": 1,
    "shares": 1
@@ -859,8 +910,8 @@ BOARD.posts = {
    "title": "잔금날, 돈부터 보내지 마세요!",
    "url": "https://www.threads.com/@neob_zip/post/Dg9fTjDjmSp",
    "type": "영상",
-   "views": 84,
-   "likes": 0,
+   "views": 88,
+   "likes": 1,
    "replies": 0,
    "reposts": 0,
    "shares": 0
@@ -871,7 +922,7 @@ BOARD.posts = {
    "url": "https://www.threads.com/@neob_zip/post/Dg9F74jj_Zu",
    "type": "여러 장",
    "views": 132,
-   "likes": 4,
+   "likes": 7,
    "replies": 6,
    "reposts": 1,
    "shares": 0
@@ -1022,28 +1073,40 @@ BOARD.posts = {
  ],
  "tt": [
   {
-   "date": "2026-12-29 12:44",
-   "title": "전세대출 전면금지 D-3 2027년 1월 1일부터 아래 세 가지에 모두 해당하는 1주택자는 전세대출 신규와 …",
-   "url": "https://www.tiktok.com/@neob_zip/video/7724566739748424961",
+   "date": "2026-12-30 16:14",
+   "title": "이제 집 살 때 사실상 현금거래 불가능 2026년 2월 10일 이후 계약부터 이미 적용되고 있습니다.",
+   "url": "https://www.tiktok.com/@neob_zip/video/7724992049556016436",
    "type": "영상",
-   "views": 86,
-   "likes": 1,
+   "views": 14,
+   "likes": 0,
    "comments": 0,
    "shares": 0,
    "avg": null,
    "full": null
   },
   {
+   "date": "2026-12-29 12:44",
+   "title": "전세대출 전면금지 D-3 2027년 1월 1일부터 아래 세 가지에 모두 해당하는 1주택자는 전세대출 신규와 …",
+   "url": "https://www.tiktok.com/@neob_zip/video/7724566739748424961",
+   "type": "영상",
+   "views": 116,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "avg": "6.28초",
+   "full": 5.2
+  },
+  {
    "date": "2026-12-28 10:32",
    "title": "집 잘못 고르기 싫다면, 이 순서대로 보세요!",
    "url": "https://www.tiktok.com/@neob_zip/video/7724161659471760692",
    "type": "영상",
-   "views": 152,
+   "views": 153,
    "likes": 0,
    "comments": 0,
    "shares": 1,
-   "avg": "6.29초",
-   "full": 2.5
+   "avg": "6.57초",
+   "full": 2.9
   },
   {
    "date": "2026-12-24 14:26",
@@ -1054,20 +1117,20 @@ BOARD.posts = {
    "likes": 0,
    "comments": 0,
    "shares": 0,
-   "avg": "6.19초",
-   "full": 5.9
+   "avg": "6.09초",
+   "full": 5.8
   },
   {
    "date": "2026-12-23 15:36",
    "title": "이런 아파트 사요?",
    "url": "https://www.tiktok.com/@neob_zip/video/7722384553305705734",
    "type": "영상",
-   "views": 796,
+   "views": 797,
    "likes": 7,
    "comments": 0,
    "shares": 0,
-   "avg": "12.04초",
-   "full": 25.9
+   "avg": "12.07초",
+   "full": 26.0
   },
   {
    "date": "2026-12-22 15:24",
@@ -1090,7 +1153,7 @@ BOARD.posts = {
    "likes": 0,
    "comments": 0,
    "shares": 0,
-   "avg": "5.37초",
+   "avg": "4.1초",
    "full": 4.0
   },
   {
@@ -1098,11 +1161,11 @@ BOARD.posts = {
    "title": "임장 전 반드시 확인할 부동산 어플 5가지",
    "url": "https://www.tiktok.com/@neob_zip/video/7720952687671479558",
    "type": "영상",
-   "views": 196,
+   "views": 197,
    "likes": 2,
    "comments": 0,
    "shares": 1,
-   "avg": "5.23초",
+   "avg": "5.39초",
    "full": 0.9
   },
   {
@@ -1114,7 +1177,7 @@ BOARD.posts = {
    "likes": 1,
    "comments": 0,
    "shares": 1,
-   "avg": "2.55초",
+   "avg": "2.56초",
    "full": 3.7
   },
   {
@@ -1126,8 +1189,8 @@ BOARD.posts = {
    "likes": 5,
    "comments": 0,
    "shares": 3,
-   "avg": "4.36초",
-   "full": 8.0
+   "avg": "4.34초",
+   "full": 7.9
   },
   {
    "date": "2026-12-15 16:04",
@@ -1138,8 +1201,8 @@ BOARD.posts = {
    "likes": 1,
    "comments": 0,
    "shares": 2,
-   "avg": "5.87초",
-   "full": 11.2
+   "avg": "5.97초",
+   "full": 11.4
   },
   {
    "date": "2026-12-11 13:56",
@@ -1150,7 +1213,7 @@ BOARD.posts = {
    "likes": 3,
    "comments": 2,
    "shares": 6,
-   "avg": "8.38초",
+   "avg": "8.35초",
    "full": 4.7
   },
   {
@@ -1162,8 +1225,8 @@ BOARD.posts = {
    "likes": 2,
    "comments": 0,
    "shares": 4,
-   "avg": "3.1초",
-   "full": 3.9
+   "avg": "3.44초",
+   "full": 4.4
   },
   {
    "date": "2026-12-09 15:54",
@@ -1185,7 +1248,7 @@ BOARD.posts = {
    "title": "중개사가 괜찮다고 해도, 등기부에 이 단어 있으면 계약금 보내면 안 됩니다",
    "url": "https://www.tiktok.com/@neob_zip/video/7716870586655313172",
    "type": "영상",
-   "views": 2149,
+   "views": 2150,
    "likes": 40,
    "comments": 0,
    "shares": 35,
@@ -1200,11 +1263,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/wPPIMtxLx10",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 1001,
+   "views": 1045,
    "ctr": null,
-   "viewed": 32.7,
+   "viewed": 33.6,
    "avg": "0:23",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-29 18:30",
@@ -1212,11 +1275,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/watch?v=w8tZGlbArKI",
    "type": "롱폼",
    "status": "업로드 완료",
-   "views": 18,
-   "ctr": 4.8,
+   "views": 39,
+   "ctr": 4.7,
    "viewed": null,
-   "avg": "1:13",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "avg": "1:10",
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-29 12:36",
@@ -1224,11 +1287,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/JoFTcKnqHMI",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 1051,
+   "views": 1112,
    "ctr": 11.5,
-   "viewed": 40.6,
+   "viewed": 41.2,
    "avg": "0:22",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-28 10:47",
@@ -1236,11 +1299,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/zcRx5HVJpyU",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 1239,
+   "views": 1248,
    "ctr": 0.0,
-   "viewed": 47.8,
+   "viewed": 48.0,
    "avg": "0:21",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-26 18:30",
@@ -1248,11 +1311,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/6aR9j8osfuM",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 27,
+   "views": 29,
    "ctr": 0.0,
    "viewed": 34.6,
    "avg": "0:20",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-26 18:30",
@@ -1264,7 +1327,7 @@ BOARD.posts = {
    "ctr": 4.7,
    "viewed": null,
    "avg": "0:43",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-25 18:30",
@@ -1273,10 +1336,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 323,
-   "ctr": 5.4,
+   "ctr": 5.3,
    "viewed": 30.2,
-   "avg": "0:25",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "avg": "0:24",
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-24 18:30",
@@ -1285,10 +1348,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 15,
-   "ctr": 3.9,
-   "viewed": 66.7,
+   "ctr": 3.8,
+   "viewed": 75.0,
    "avg": "0:24",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-24 14:21",
@@ -1296,11 +1359,11 @@ BOARD.posts = {
    "url": "https://www.youtube.com/shorts/ngPUNw0YWFw",
    "type": "쇼츠",
    "status": "업로드 완료",
-   "views": 3246,
+   "views": 3249,
    "ctr": 3.0,
    "viewed": 50.9,
    "avg": "0:27",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-23 15:14",
@@ -1309,10 +1372,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 1046,
-   "ctr": 3.2,
+   "ctr": 3.1,
    "viewed": 36.6,
    "avg": "0:35",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-22 18:30",
@@ -1324,7 +1387,7 @@ BOARD.posts = {
    "ctr": 3.2,
    "viewed": null,
    "avg": "1:25",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-22 15:12",
@@ -1333,10 +1396,10 @@ BOARD.posts = {
    "type": "쇼츠",
    "status": "업로드 완료",
    "views": 29,
-   "ctr": 5.4,
-   "viewed": 66.7,
+   "ctr": 5.3,
+   "viewed": 65.0,
    "avg": "0:13",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-21 18:30",
@@ -1348,7 +1411,7 @@ BOARD.posts = {
    "ctr": 5.3,
    "viewed": 49.5,
    "avg": "0:16",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-21 14:36",
@@ -1360,7 +1423,7 @@ BOARD.posts = {
    "ctr": 1.2,
    "viewed": 17.3,
    "avg": "0:16",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-20 18:30",
@@ -1372,7 +1435,7 @@ BOARD.posts = {
    "ctr": 1.9,
    "viewed": 55.2,
    "avg": "0:19",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-19 18:30",
@@ -1384,7 +1447,7 @@ BOARD.posts = {
    "ctr": 1.8,
    "viewed": 71.4,
    "avg": "0:12",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-19 12:00",
@@ -1394,9 +1457,9 @@ BOARD.posts = {
    "status": "업로드 완료",
    "views": 204,
    "ctr": 4.2,
-   "viewed": 37.3,
+   "viewed": 37.8,
    "avg": "0:18",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-18 18:30",
@@ -1408,7 +1471,7 @@ BOARD.posts = {
    "ctr": 4.1,
    "viewed": 19.1,
    "avg": "0:10",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-18 18:30",
@@ -1420,7 +1483,7 @@ BOARD.posts = {
    "ctr": 4.5,
    "viewed": null,
    "avg": "1:52",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-18 15:43",
@@ -1432,7 +1495,7 @@ BOARD.posts = {
    "ctr": 1.6,
    "viewed": 24.3,
    "avg": "0:22",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-17 18:30",
@@ -1444,7 +1507,7 @@ BOARD.posts = {
    "ctr": 2.7,
    "viewed": 13.5,
    "avg": "0:07",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-17 18:30",
@@ -1455,8 +1518,8 @@ BOARD.posts = {
    "views": 274,
    "ctr": 3.7,
    "viewed": null,
-   "avg": "2:33",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "avg": "2:31",
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-17 13:38",
@@ -1468,7 +1531,7 @@ BOARD.posts = {
    "ctr": 2.2,
    "viewed": 27.4,
    "avg": "0:20",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-16 18:30",
@@ -1480,7 +1543,7 @@ BOARD.posts = {
    "ctr": 1.7,
    "viewed": 13.5,
    "avg": "0:09",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-16 12:48",
@@ -1492,7 +1555,7 @@ BOARD.posts = {
    "ctr": 4.0,
    "viewed": 35.2,
    "avg": "0:22",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-15 18:30",
@@ -1504,7 +1567,7 @@ BOARD.posts = {
    "ctr": 3.4,
    "viewed": null,
    "avg": "4:15",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-15 15:56",
@@ -1516,7 +1579,7 @@ BOARD.posts = {
    "ctr": 4.9,
    "viewed": 40.3,
    "avg": "0:21",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-13 19:00",
@@ -1528,7 +1591,7 @@ BOARD.posts = {
    "ctr": 0.0,
    "viewed": 12.9,
    "avg": "0:21",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-12 19:00",
@@ -1540,7 +1603,7 @@ BOARD.posts = {
    "ctr": 2.9,
    "viewed": 24.1,
    "avg": "0:09",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-12 11:00",
@@ -1552,7 +1615,7 @@ BOARD.posts = {
    "ctr": 3.6,
    "viewed": 20.4,
    "avg": "0:10",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-11 19:00",
@@ -1564,7 +1627,7 @@ BOARD.posts = {
    "ctr": 1.0,
    "viewed": 23.8,
    "avg": "0:08",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-11 12:47",
@@ -1576,7 +1639,7 @@ BOARD.posts = {
    "ctr": 0.0,
    "viewed": 48.5,
    "avg": "0:30",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-10 19:30",
@@ -1588,7 +1651,7 @@ BOARD.posts = {
    "ctr": 5.0,
    "viewed": null,
    "avg": "4:33",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-10 15:49",
@@ -1600,7 +1663,7 @@ BOARD.posts = {
    "ctr": 6.4,
    "viewed": 19.4,
    "avg": "0:24",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-09 15:44",
@@ -1612,7 +1675,7 @@ BOARD.posts = {
    "ctr": 8.7,
    "viewed": 10.0,
    "avg": "0:20",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   },
   {
    "date": "2026-12-08 18:46",
@@ -1624,10 +1687,20 @@ BOARD.posts = {
    "ctr": 4.6,
    "viewed": 37.0,
    "avg": "0:24",
-   "note": "스튜디오 12/30 09:57 자동 확인"
+   "note": "스튜디오 12/30 17:07 자동 확인"
   }
  ],
  "clip": [
+  {
+   "date": "2026-12-30 16:07",
+   "title": "이제 집 살 때 사실상 현금거래 불가능",
+   "url": "https://clip.naver.com/@neob_zip",
+   "type": "클립",
+   "sec": 28,
+   "views": 0,
+   "viewers": null,
+   "src": null
+  },
   {
    "date": "2026-12-29 12:35",
    "title": "전세대출 전면금지 D-3",
@@ -1635,8 +1708,8 @@ BOARD.posts = {
    "type": "클립",
    "sec": 20,
    "views": 27,
-   "viewers": null,
-   "src": null
+   "viewers": 13,
+   "src": "통합검색 100%"
   },
   {
    "date": "2026-12-28 10:46",
@@ -1644,7 +1717,7 @@ BOARD.posts = {
    "url": "https://clip.naver.com/@neob_zip",
    "type": "클립",
    "sec": 32,
-   "views": 2,
+   "views": 3,
    "viewers": 1,
    "src": "통합검색 100%"
   },
@@ -1654,9 +1727,9 @@ BOARD.posts = {
    "url": "https://clip.naver.com/@neob_zip",
    "type": "클립",
    "sec": 22,
-   "views": 55,
-   "viewers": 29,
-   "src": "통합검색 76% · 기타 13% · 네이버 클립 해시태그 그리드뷰 7% · 클립프로필 엔드뷰어 2% · 클립검색 2%"
+   "views": 58,
+   "viewers": 34,
+   "src": "통합검색 80% · 기타 11% · 네이버 클립 해시태그 그리드뷰 6% · 클립프로필 엔드뷰어 2% · 클립검색 2%"
   },
   {
    "date": "2026-12-23 15:16",
@@ -1675,8 +1748,8 @@ BOARD.posts = {
    "type": "클립",
    "sec": 34,
    "views": 8,
-   "viewers": 4,
-   "src": "통합검색 83% · 클립검색 17%"
+   "viewers": 7,
+   "src": "통합검색 78% · 기타 11% · 클립검색 11%"
   },
   {
    "date": "2026-12-21 14:36",
@@ -1684,7 +1757,7 @@ BOARD.posts = {
    "url": "https://clip.naver.com/@neob_zip",
    "type": "클립",
    "sec": 25,
-   "views": 6,
+   "views": 7,
    "viewers": 5,
    "src": "통합검색 83% · 클립프로필 엔드뷰어 17%"
   },
@@ -1694,9 +1767,9 @@ BOARD.posts = {
    "url": "https://clip.naver.com/@neob_zip",
    "type": "클립",
    "sec": 51,
-   "views": 89,
-   "viewers": 48,
-   "src": "통합검색 91% · 기타 6% · 클립검색 3%"
+   "views": 91,
+   "viewers": 61,
+   "src": "통합검색 93% · 기타 5% · 클립검색 2%"
   },
   {
    "date": "2026-12-17 13:38",
@@ -1714,8 +1787,8 @@ BOARD.posts = {
    "url": "https://clip.naver.com/@neob_zip",
    "type": "클립",
    "sec": 23,
-   "views": 64,
-   "viewers": 39,
+   "views": 65,
+   "viewers": 42,
    "src": "통합검색 97% · 기타 2% · 클립검색 2%"
   },
   {
@@ -1724,8 +1797,8 @@ BOARD.posts = {
    "url": "https://clip.naver.com/@neob_zip",
    "type": "클립",
    "sec": 25,
-   "views": 46,
-   "viewers": 33,
+   "views": 49,
+   "viewers": 34,
    "src": "통합검색 100%"
   },
   {
@@ -1735,7 +1808,7 @@ BOARD.posts = {
    "type": "클립",
    "sec": 41,
    "views": 46,
-   "viewers": 27,
+   "viewers": 29,
    "src": "통합검색 100%"
   },
   {
@@ -1744,8 +1817,8 @@ BOARD.posts = {
    "url": "https://clip.naver.com/@neob_zip",
    "type": "클립",
    "sec": 26,
-   "views": 102,
-   "viewers": 73,
+   "views": 104,
+   "viewers": 79,
    "src": "통합검색 100%"
   },
   {
@@ -1755,7 +1828,7 @@ BOARD.posts = {
    "type": "클립",
    "sec": 27,
    "views": 309,
-   "viewers": 177,
+   "viewers": 179,
    "src": "통합검색 87% · 기타 6% · 클립검색 4% · 네이버 경제피드 3%"
   },
   {
@@ -1765,7 +1838,7 @@ BOARD.posts = {
    "type": "클립",
    "sec": 32,
    "views": 86,
-   "viewers": 57,
+   "viewers": 58,
    "src": "통합검색 94% · 클립검색 6%"
   }
  ]
