@@ -599,5 +599,13 @@ BOARD.log = [
   "rec": "16:12 녹화",
   "manual": "",
   "link": ""
+ },
+ {
+  "date": "2026-12-31",
+  "ch": "th",
+  "what": "새해 인사 스레드 게시(양 그림 영상 v4)",
+  "rec": "16:10 녹화",
+  "manual": "",
+  "link": "https://www.threads.com/@neob_zip/post/DhmqIRtjmDG"
  }
 ];
